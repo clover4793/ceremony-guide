@@ -1,0 +1,2450 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>경조사·조문·제사 | 클로버 랩 4호</title>
+<meta name="description" content="축의금·조의금 금액과 봉투 쓰는 법, 조문 예절과 문자 멘트, 차례상·간소화 제사상 배치까지 10초 만에 정리하는 경조사 예절 가이드. 입력 내용은 기기 안에서만 계산돼요.">
+<meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231e293b'/%3E%3Cg fill='%23f6ecd7'%3E%3Ccircle cx='32' cy='19' r='9'/%3E%3Ccircle cx='19' cy='32' r='9'/%3E%3Ccircle cx='45' cy='32' r='9'/%3E%3Ccircle cx='32' cy='45' r='9'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4' fill='%231e293b'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --fill: #f3ede2;
+    --fill-deep: #e8dfcf;
+    --ink: #1e293b;
+    --ink-2: #3b4759;
+    --muted: #5f6b7c;
+    --faint: #9aa5b4;
+    --line: rgba(30, 41, 59, .10);
+    --line-2: rgba(30, 41, 59, .18);
+    --navy: #1e293b;
+    --navy-2: #26334a;
+    --on-navy: #f8f5ef;
+    --gold: #a8823a;
+    --gold-deep: #7c5d22;
+    --gold-soft: #f6ecd7;
+    --gold-line: rgba(168, 130, 58, .38);
+    --sage: #4c7a62;
+    --sage-deep: #365c49;
+    --sage-soft: #e7efe9;
+    --sage-line: #bcd3c4;
+    --rose: #9b4b4b;
+    --rose-deep: #7e3a3a;
+    --rose-soft: #f7e9e6;
+    --rose-line: #e3c2bc;
+    --r-lg: 20px;
+    --r-md: 14px;
+    --r-sm: 10px;
+    --sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", sans-serif;
+    --serif: Hahmlet, "Noto Serif KR", "Noto Serif CJK KR", "AppleMyungjo", "Nanum Myeongjo", Batang, Georgia, serif;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; color-scheme: light; }
+  html, body { margin: 0; padding: 0; overflow-x: hidden; }
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+  button { cursor: pointer; border: 0; background: none; padding: 0; }
+  [hidden] { display: none !important; }
+  a { color: inherit; }
+  svg { display: block; }
+
+  .app {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 18px 16px calc(40px + env(safe-area-inset-bottom));
+  }
+
+  /* ───────── Header ───────── */
+  .top { padding: 2px 2px 0; }
+  .brand-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .brand { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; color: var(--ink); }
+  .brand-emoji { font-size: 16px; line-height: 1; }
+  .brand .lab { letter-spacing: .01em; }
+  .brand .no {
+    font-size: 10.5px; font-weight: 800; color: var(--gold-deep);
+    background: var(--gold-soft); border: 1px solid var(--gold-line);
+    padding: 1px 7px; border-radius: 99px; letter-spacing: .02em;
+  }
+  .top-chip {
+    font-size: 10.5px; font-weight: 700; color: var(--sage-deep);
+    background: var(--sage-soft); border: 1px solid var(--sage-line);
+    padding: 3px 9px; border-radius: 99px; white-space: nowrap;
+  }
+  .hero { margin-top: 13px; }
+  .hero h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 1.2;
+    letter-spacing: -.025em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .hero .tagline { margin: 6px 0 0; font-size: 14px; font-weight: 600; color: var(--ink-2); letter-spacing: -.01em; }
+  .privacy {
+    margin: 11px 0 0; display: flex; align-items: flex-start; gap: 7px;
+    padding: 8px 11px; background: var(--sage-soft); border: 1px solid var(--sage-line);
+    border-radius: 12px; font-size: 11.5px; font-weight: 600; line-height: 1.5; color: var(--sage-deep);
+  }
+  .privacy svg { flex: none; width: 15px; height: 15px; margin-top: 2px; }
+
+  /* ───────── Tabs ───────── */
+  .tabs {
+    position: sticky; top: 0; z-index: 30;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+    padding: 8px 0; margin-top: 8px;
+    background: var(--bg);
+    box-shadow: 0 0 0 16px var(--bg);
+  }
+  .tab {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-height: 56px; padding: 5px 4px; border-radius: 14px;
+    background: var(--card); border: 1px solid var(--line);
+    color: var(--ink-2); font-weight: 700;
+    transition: background .16s ease, color .16s ease, transform .12s ease, box-shadow .16s ease;
+  }
+  .tab .tab-ic { font-size: 15px; line-height: 1.1; }
+  .tab .tab-tx { font-size: 12px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
+  .tab:active { transform: scale(.97); }
+  .tab.active { background: var(--navy); border-color: var(--navy); color: var(--on-navy); box-shadow: 0 6px 16px rgba(30, 41, 59, .18); }
+
+  .swipe-hint {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: fit-content; max-width: 100%; margin: 8px auto 0; padding: 7px 14px;
+    border-radius: 99px; background: var(--gold-soft); border: 1px solid var(--gold-line);
+    font-size: 12px; font-weight: 700; color: var(--gold-deep); line-height: 1.3;
+  }
+  .swipe-hint .sh { font-weight: 800; font-size: 13px; }
+  .swipe-hint .sh.l { animation: nudgeL 1.6s ease-in-out infinite; }
+  .swipe-hint .sh.r { animation: nudgeR 1.6s ease-in-out infinite; }
+  @keyframes nudgeL { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-3px); } }
+  @keyframes nudgeR { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(3px); } }
+
+  /* ───────── Pane scroller (3 tabs + swipe) ───────── */
+  .pane-scroller {
+    display: flex; align-items: flex-start;
+    overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none; -ms-overflow-style: none;
+    touch-action: pan-x pan-y;
+    padding-bottom: 2px;
+    margin-top: 6px;
+  }
+  .pane-scroller::-webkit-scrollbar { display: none; }
+  .pane {
+    flex: 0 0 100%; width: 100%; min-width: 0;
+    scroll-snap-align: start; scroll-snap-stop: always;
+    padding: 4px 0 6px;
+  }
+
+  .pane-head { padding: 2px 4px 2px; }
+  .pane-title { margin: 0; font-family: var(--serif); font-size: 21px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+  .pane-sub { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+  /* ───────── Cards ───────── */
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg);
+    padding: 15px 14px; margin-top: 12px;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, .04);
+  }
+  .card-head { margin-bottom: 12px; }
+  .card-title { margin: 0; font-family: var(--serif); font-size: 17px; font-weight: 800; letter-spacing: -.01em; color: var(--ink); }
+  .card-sub { margin: 4px 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .card-sub b { color: var(--ink-2); font-weight: 800; }
+  .card-note { margin: 12px 0 0; font-size: 11.5px; color: var(--muted); line-height: 1.55; }
+
+  /* ───────── Form controls ───────── */
+  .field + .field { margin-top: 12px; }
+  .f-label { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; font-size: 12px; font-weight: 800; color: var(--ink-2); letter-spacing: .01em; }
+  .f-note { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--fill); padding: 4px; border-radius: 14px; }
+  .seg-btn {
+    min-height: 44px; border-radius: 11px; padding: 4px 6px;
+    font-size: 13px; font-weight: 700; line-height: 1.25; color: var(--ink-2);
+    transition: background .16s ease, color .16s ease, transform .12s ease;
+  }
+  .seg-btn:active:not(:disabled) { transform: scale(.97); }
+  .seg-btn.active { background: var(--navy); color: var(--on-navy); box-shadow: 0 4px 10px rgba(30, 41, 59, .18); }
+  .seg-btn:disabled { opacity: .38; cursor: default; }
+  .field.is-off .f-label { color: var(--muted); }
+
+  .chips { display: grid; gap: 6px; }
+  .chips.cols3 { grid-template-columns: repeat(3, 1fr); }
+  .chip {
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    min-height: 44px; padding: 4px; border-radius: 12px;
+    background: var(--fill); color: var(--ink-2);
+    font-size: 12px; font-weight: 700; line-height: 1.25;
+    transition: background .16s ease, color .16s ease, transform .12s ease;
+  }
+  .chip:active { transform: scale(.97); }
+  .chip.active { background: var(--navy); color: var(--on-navy); box-shadow: 0 4px 10px rgba(30, 41, 59, .16); }
+
+  .market-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    margin-top: 13px; padding: 9px 12px;
+    background: var(--gold-soft); border: 1px solid var(--gold-line); border-radius: 14px;
+  }
+  .mr-title { font-size: 13px; font-weight: 800; color: var(--gold-deep); }
+  .mr-sub { margin-top: 1px; font-size: 10.5px; line-height: 1.4; color: #75623e; font-weight: 600; }
+  .switch { flex: none; width: 56px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; }
+  .sw-track { position: relative; display: block; width: 52px; height: 30px; border-radius: 99px; background: #c9bea9; transition: background .18s ease, transform .12s ease; }
+  .switch.on .sw-track { background: var(--gold-deep); }
+  .switch:active .sw-track { transform: scale(.96); }
+  .switch .knob {
+    position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+    background: #ffffff; box-shadow: 0 2px 5px rgba(30, 41, 59, .24);
+    transition: transform .18s ease;
+  }
+  .switch.on .knob { transform: translateX(22px); }
+
+  /* ───────── Result card (tab 1) ───────── */
+  .result-card {
+    position: relative; overflow: hidden;
+    padding: 16px 16px 15px; border: 0; border-radius: var(--r-lg); margin-top: 12px;
+    color: #f8f5ef;
+    background: linear-gradient(155deg, #273450 0%, #1a2436 100%);
+    box-shadow: 0 12px 26px rgba(30, 41, 59, .20);
+  }
+  .result-card::after {
+    content: ""; position: absolute; right: -46px; top: -56px; width: 160px; height: 160px;
+    border-radius: 50%; background: radial-gradient(circle, rgba(232, 201, 135, .22), transparent 70%);
+    pointer-events: none;
+  }
+  .rc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .rc-label { font-size: 11.5px; font-weight: 800; color: #e8c987; letter-spacing: .04em; }
+  .rc-base { font-size: 10.5px; font-weight: 700; color: rgba(248, 245, 239, .88); background: rgba(255, 255, 255, .13); padding: 3px 8px; border-radius: 99px; white-space: nowrap; }
+  .rc-cond { margin-top: 6px; font-size: 11.5px; line-height: 1.45; color: rgba(248, 245, 239, .7); }
+  .rc-amount { display: flex; align-items: baseline; gap: 4px; margin-top: 3px; }
+  .rc-num { display: inline-block; font-size: 41px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; color: #ffffff; font-variant-numeric: tabular-nums; }
+  .rc-unit { font-size: 20px; font-weight: 700; color: rgba(248, 245, 239, .82); }
+  .rc-num.bump { animation: bump .22s ease-out; }
+  @keyframes bump { 0% { transform: scale(.94); opacity: .6; } 100% { transform: scale(1); opacity: 1; } }
+  .rc-won { margin-top: 1px; font-size: 11.5px; color: rgba(248, 245, 239, .58); font-variant-numeric: tabular-nums; }
+  .rc-reason { position: relative; z-index: 1; margin: 10px 0 0; font-size: 13px; line-height: 1.6; color: rgba(248, 245, 239, .92); }
+
+  /* ───────── Envelope (tab 1) ───────── */
+  .mini-label { margin-bottom: 6px; font-size: 11.5px; font-weight: 800; color: var(--ink-2); }
+  .front-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .f-chip {
+    min-height: 44px; padding: 0 13px; border-radius: 99px;
+    background: var(--fill); color: var(--ink-2);
+    font-family: var(--serif); font-size: 13px; font-weight: 700; letter-spacing: .02em;
+    transition: background .16s ease, color .16s ease, transform .12s ease;
+  }
+  .f-chip:active { transform: scale(.97); }
+  .f-chip.active { background: var(--navy); color: var(--on-navy); }
+
+  .env-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .env-col { min-width: 0; }
+  .envelope {
+    position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 10px; overflow: hidden;
+    border: 1px solid #e3d8c6; box-shadow: 0 8px 18px rgba(30, 41, 59, .10);
+  }
+  .envelope.front.wedding { background: linear-gradient(165deg, #fffdf8 0%, #fbf4e6 100%); border-color: #e6d5b3; }
+  .envelope.front.funeral { background: linear-gradient(165deg, #fbfaf7 0%, #eeece6 100%); border-color: #d6d3ca; }
+  .envelope.back { background: linear-gradient(165deg, #fffdf8 0%, #f8f2e6 100%); border-color: #e3d8c6; }
+  .env-flap { position: absolute; inset: 0; width: 100%; height: 100%; color: #c5b292; pointer-events: none; }
+  .envelope.front.wedding .env-flap { color: #b99a5e; }
+  .envelope.front.funeral .env-flap { color: #9aa0a8; }
+  .envelope.front::after {
+    content: ""; position: absolute; inset: 9px; border: 1px solid rgba(168, 130, 58, .42);
+    border-radius: 5px; pointer-events: none;
+  }
+  .envelope.front.funeral::after { border-color: rgba(30, 41, 59, .14); }
+  .env-front-text {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    padding-top: 8%;
+    writing-mode: vertical-rl; text-orientation: upright;
+    font-family: var(--serif); font-weight: 800; color: var(--ink); line-height: 1;
+    transition: color .18s ease;
+  }
+  .env-front-text.is-two { font-size: 36px; letter-spacing: .16em; }
+  .env-front-text.is-three { font-size: 26px; letter-spacing: .08em; }
+  .env-front-text.is-four { font-size: 20px; letter-spacing: .04em; }
+  .envelope.front.funeral .env-front-text { color: #1f2937; }
+
+  .env-back-text { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: flex-end; gap: 6px; }
+  .eb-name, .eb-aff { writing-mode: vertical-rl; text-orientation: upright; font-family: var(--serif); line-height: 1.05; max-height: 104px; overflow: hidden; }
+  .eb-name { font-size: 17px; font-weight: 800; color: var(--ink); letter-spacing: .06em; }
+  .eb-aff { font-size: 11.5px; font-weight: 600; color: var(--ink-2); letter-spacing: .02em; padding-bottom: 7px; }
+  .eb-name.is-empty, .eb-aff.is-empty { color: var(--faint); font-weight: 500; }
+  .env-cap { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--muted); }
+
+  .env-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .fld { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .fld-lbl { padding-left: 2px; font-size: 11px; font-weight: 800; color: var(--muted); }
+  .fld input {
+    width: 100%; min-height: 46px; padding: 0 12px; border-radius: 12px;
+    border: 1.5px solid transparent; background: var(--fill);
+    font-size: 16px; font-weight: 700; color: var(--ink); outline: none;
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .fld input::placeholder { color: var(--faint); font-weight: 500; }
+  .fld input:focus { border-color: var(--gold); background: #ffffff; }
+  .env-help { margin: 8px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--muted); }
+  .env-help b { color: var(--ink-2); font-weight: 800; }
+
+  .tips { margin-top: 14px; padding: 12px 12px 10px; background: var(--gold-soft); border: 1px solid var(--gold-line); border-radius: 14px; }
+  .tips-title { margin-bottom: 7px; font-size: 12px; font-weight: 800; color: var(--gold-deep); }
+  .tip-list { margin: 0; padding: 0; list-style: none; counter-reset: tip; }
+  .tip-list li { position: relative; padding-left: 22px; font-size: 12px; line-height: 1.55; color: #4d4130; }
+  .tip-list li + li { margin-top: 6px; }
+  .tip-list li::before {
+    counter-increment: tip; content: counter(tip);
+    position: absolute; left: 0; top: 1px; width: 16px; height: 16px; border-radius: 50%;
+    background: var(--gold-deep); color: #fff7e8; font-size: 10px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tip-list b { color: var(--gold-deep); font-weight: 800; }
+
+  /* ───────── Tab 2: 조문 예의 ───────── */
+  .steps { display: flex; flex-direction: column; gap: 6px; }
+  .step { border-radius: 14px; background: var(--fill); overflow: hidden; }
+  .step-btn { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 12px; text-align: left; }
+  .step-btn:active { background: rgba(30, 41, 59, .04); }
+  .step-no {
+    flex: none; width: 26px; height: 26px; border-radius: 50%;
+    background: var(--gold-soft); color: var(--gold-deep); border: 1px solid var(--gold-line);
+    font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+    transition: background .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .step-btn[aria-expanded="true"] .step-no { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+  .step-tx { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+  .step-tx b { font-size: 14px; font-weight: 800; color: var(--ink); }
+  .step-tx small { font-size: 11.5px; font-weight: 600; color: var(--muted); }
+  .chev { flex: none; width: 18px; height: 18px; color: var(--muted); transition: transform .18s ease; }
+  [aria-expanded="true"] > .chev,
+  [aria-expanded="true"] .step-btn > .chev,
+  .step-btn[aria-expanded="true"] .chev,
+  .altar-row[aria-expanded="true"] .chev,
+  .ghost-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  .step-body { padding: 0 12px 12px 48px; font-size: 12.5px; line-height: 1.65; color: var(--ink-2); }
+  .step-body b { color: var(--ink); font-weight: 800; }
+
+  .gs-table { display: flex; flex-direction: column; gap: 6px; }
+  .gs-row { display: grid; grid-template-columns: 44px 1fr 1fr; gap: 6px; align-items: stretch; }
+  .gs-cell {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-width: 0; padding: 8px 4px; border-radius: 12px; background: var(--fill); text-align: center;
+  }
+  .gs-head .gs-cell { background: transparent; padding: 2px 4px 4px; }
+  .gs-head .gs-cell b { font-size: 12.5px; font-weight: 800; color: var(--ink); }
+  .gs-head .gs-cell small { font-size: 10px; font-weight: 600; color: var(--muted); }
+  .gs-who { background: var(--navy); color: var(--on-navy); font-size: 12.5px; font-weight: 800; }
+  .gs-val b { font-size: 12px; font-weight: 800; color: var(--ink); }
+  .hand-diagram { position: relative; width: 88px; height: 42px; margin: 0 auto 4px; }
+  .hand-diagram .hd {
+    position: absolute; width: 56px; height: 21px; border-radius: 99px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10.5px; font-weight: 800; line-height: 1;
+  }
+  .hand-diagram .hd.top { left: 4px; top: 0; z-index: 2; background: var(--gold-soft); border: 1.5px solid var(--gold); color: var(--gold-deep); }
+  .hand-diagram .hd.bot { left: 28px; bottom: 0; background: #e6dfd2; color: var(--muted); }
+  .gs-mnemonic {
+    margin: 12px 0 0; padding: 10px 12px; background: var(--sage-soft); border: 1px solid var(--sage-line);
+    border-radius: 12px; font-size: 12px; line-height: 1.55; color: var(--sage-deep); font-weight: 600;
+  }
+  .gs-mnemonic b { font-weight: 800; }
+
+  .say-box { border-radius: 14px; padding: 12px 12px 11px; }
+  .say-box + .say-box { margin-top: 8px; }
+  .say-box.good { background: var(--sage-soft); border: 1px solid var(--sage-line); }
+  .say-box.bad { background: var(--rose-soft); border: 1px solid var(--rose-line); }
+  .say-head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 13px; }
+  .say-mark { width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; color: #ffffff; }
+  .good .say-mark { background: var(--sage); }
+  .bad .say-mark { background: var(--rose); }
+  .good .say-head b { color: var(--sage-deep); }
+  .bad .say-head b { color: var(--rose-deep); }
+  .say-list { margin: 0; padding: 0; list-style: none; }
+  .say-list li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.6; color: #2f3a4a; }
+  .say-list li + li { margin-top: 4px; }
+  .say-list li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: .45; }
+  .say-list b { font-weight: 800; }
+  .bad .say-list b { color: var(--rose-deep); }
+
+  .relig-list { display: flex; flex-direction: column; gap: 6px; }
+  .relig { display: flex; align-items: flex-start; gap: 8px; padding: 10px 11px; background: var(--fill); border-radius: 12px; }
+  .relig-tag {
+    flex: none; min-width: 46px; text-align: center; margin-top: 1px; padding: 3px 6px; border-radius: 8px;
+    font-size: 11px; font-weight: 800; color: var(--gold-deep); background: var(--gold-soft); border: 1px solid var(--gold-line); white-space: nowrap;
+  }
+  .relig p { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-2); }
+
+  .msg-group-label { display: inline-block; margin: 12px 0 6px; font-size: 12px; font-weight: 800; color: var(--gold-deep); }
+  .msg-group-label:first-of-type { margin-top: 2px; }
+  .msg { padding: 11px 12px; background: #f7f2e9; border-radius: 14px; }
+  .msg + .msg { margin-top: 6px; }
+  .msg-tag { display: inline-block; margin-bottom: 4px; font-size: 10.5px; font-weight: 800; color: var(--sage-deep); }
+  .msg-text { margin: 0; font-size: 13px; line-height: 1.6; color: var(--ink); -webkit-user-select: text; user-select: text; }
+  .msg-foot { display: flex; justify-content: flex-end; margin-top: 8px; }
+  .copy-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    min-height: 44px; padding: 0 15px; border-radius: 12px;
+    background: var(--navy); color: var(--on-navy); font-size: 12.5px; font-weight: 800;
+    transition: background .16s ease, transform .12s ease;
+  }
+  .copy-btn:active { transform: scale(.97); }
+  .copy-btn svg { width: 15px; height: 15px; }
+  .copy-btn.copied { background: var(--sage); }
+
+  /* ───────── Tab 3: 차례상 ───────── */
+  .mode-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--fill); padding: 4px; border-radius: 16px; margin-top: 12px; }
+  .mode-btn {
+    min-height: 46px; padding: 4px; border-radius: 12px;
+    font-size: 12.5px; font-weight: 800; line-height: 1.25; color: var(--ink-2);
+    transition: background .16s ease, color .16s ease, transform .12s ease;
+  }
+  .mode-btn:active { transform: scale(.98); }
+  .mode-btn.active { background: var(--navy); color: var(--on-navy); box-shadow: 0 4px 10px rgba(30, 41, 59, .16); }
+
+  .altar-board {
+    display: flex; flex-direction: column; gap: 6px; padding: 12px 10px;
+    background: linear-gradient(180deg, #f6ecd7 0%, #f4eee3 55%, #edf1ec 100%);
+    border: 1px solid var(--line); border-radius: 16px;
+  }
+  .altar-end { text-align: center; font-size: 10.5px; font-weight: 800; color: var(--muted); letter-spacing: .04em; }
+  .altar-row-wrap { border-radius: 12px; background: rgba(255, 255, 255, .74); border: 1.5px solid transparent; overflow: hidden; transition: border-color .15s ease, background .15s ease; }
+  .altar-row-wrap.open { border-color: var(--gold); background: #ffffff; }
+  .altar-row { display: flex; align-items: center; gap: 7px; width: 100%; min-height: 48px; padding: 6px 8px; text-align: left; }
+  .altar-row:active { background: rgba(30, 41, 59, .04); }
+  .ar-no { flex: none; width: 34px; height: 24px; border-radius: 99px; background: var(--navy); color: var(--on-navy); font-size: 10.5px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .ar-items { flex: 1 1 auto; min-width: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+  .dish { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 8px; background: var(--fill); font-size: 11.5px; font-weight: 800; color: var(--ink); line-height: 1.3; white-space: nowrap; }
+  .altar-row-wrap.r2 .dish { background: #e7efe9; }
+  .altar-row-wrap.r3 .dish { background: #f6ecd7; }
+  .altar-row-wrap.r5 .dish { background: #f5e7e2; }
+  .ar-desc { padding: 0 10px 10px 49px; font-size: 12px; line-height: 1.6; color: var(--ink-2); }
+
+  .ghost-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; min-height: 48px; margin-top: 12px; padding: 0 14px; border-radius: 14px;
+    background: var(--card); border: 1.5px solid var(--gold-line); color: var(--gold-deep);
+    font-size: 13px; font-weight: 800;
+    transition: background .16s ease, transform .12s ease;
+  }
+  .ghost-btn:active { transform: scale(.98); background: var(--gold-soft); }
+  .ghost-btn .chev { color: var(--gold-deep); }
+  .region-panel { margin-top: 8px; }
+  .region { padding: 10px 12px; background: var(--fill); border-radius: 12px; }
+  .region + .region { margin-top: 6px; }
+  .region b { display: block; margin-bottom: 2px; font-size: 12.5px; font-weight: 800; color: var(--ink); }
+  .region p { margin: 0; font-size: 12px; line-height: 1.6; color: var(--ink-2); }
+
+  .simple-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .dish-card { padding: 11px 11px 10px; border-radius: 14px; background: var(--sage-soft); border: 1px solid transparent; }
+  .dish-card.fav { background: var(--gold-soft); border-color: rgba(168, 130, 58, .18); }
+  .dish-card .dk { display: block; margin-bottom: 2px; font-size: 10px; font-weight: 800; color: var(--sage-deep); }
+  .dish-card.fav .dk { color: var(--gold-deep); }
+  .dish-card .dn { display: block; font-size: 13.5px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+  .dish-card .dd { display: block; margin-top: 2px; font-size: 11px; line-height: 1.45; color: var(--muted); }
+
+  .chk-list { display: flex; flex-direction: column; gap: 6px; }
+  .chk {
+    display: flex; align-items: center; gap: 9px; width: 100%; min-height: 48px; padding: 8px 10px;
+    border-radius: 12px; background: var(--fill); text-align: left;
+    transition: background .15s ease, transform .12s ease;
+  }
+  .chk:active { transform: scale(.99); }
+  .chk-box { flex: none; width: 22px; height: 22px; border-radius: 7px; border: 1.5px solid var(--muted); position: relative; transition: background .15s ease, border-color .15s ease; }
+  .chk[aria-checked="true"] .chk-box { background: var(--sage); border-color: var(--sage); }
+  .chk[aria-checked="true"] .chk-box::after {
+    content: ""; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px;
+    border: solid #ffffff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg);
+  }
+  .chk-tx { flex: 1 1 auto; min-width: 0; font-size: 12.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+  .chk[aria-checked="true"] .chk-tx { color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(95, 107, 124, .5); }
+  .chk-badge { flex: none; padding: 3px 7px; border-radius: 8px; font-size: 10px; font-weight: 800; white-space: nowrap; }
+  .chk-badge.must { background: var(--navy); color: var(--on-navy); }
+  .chk-badge.opt { background: #e4dccd; color: #6a583a; }
+
+  .jibang { display: flex; flex-direction: column; gap: 6px; }
+  .jb-row { display: flex; align-items: center; gap: 8px; padding: 9px 11px; background: #f7f2e9; border-radius: 12px; }
+  .jb-who { flex: none; min-width: 46px; font-size: 11.5px; font-weight: 800; color: var(--gold-deep); }
+  .jb-tx { font-family: var(--serif); font-size: 14px; font-weight: 700; color: var(--ink); letter-spacing: .02em; line-height: 1.4; }
+  .jb-note { margin: 10px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
+
+  .closing {
+    margin-top: 14px; padding: 18px 16px; border-radius: var(--r-lg);
+    background: linear-gradient(155deg, #f6ecd7 0%, #f0e2c6 100%);
+    border: 1px solid var(--gold-line); text-align: center;
+  }
+  .closing-main { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 800; letter-spacing: -.01em; color: var(--gold-deep); }
+  .closing-sub { margin: 6px 0 0; font-size: 12.5px; line-height: 1.6; color: #5a4a2c; }
+
+  .foot { margin: 16px 0 0; text-align: center; font-size: 11px; color: var(--muted); line-height: 1.5; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 100;
+    transform: translate(-50%, 12px); max-width: calc(100vw - 32px);
+    padding: 11px 18px; border-radius: 99px; background: rgba(30, 41, 59, .96); color: var(--on-navy);
+    font-size: 13px; font-weight: 800; text-align: center; box-shadow: 0 10px 24px rgba(30, 41, 59, .28);
+    opacity: 0; pointer-events: none; transition: opacity .18s ease, transform .18s ease;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ───────── Tab 3: 상차림 그림 (v1.1) ───────── */
+  .altar-fig { margin: 0 0 12px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #f3ead9; }
+  .altar-svg { display: block; width: 100%; height: auto; }
+  .altar-svg text { font-family: var(--sans); }
+  .altar-svg .dlb { font-size: 10px; font-weight: 800; text-anchor: middle; letter-spacing: -.02em; }
+  .trad-svg .dlb { fill: #f8ead0; }
+  .mod-svg .dlb { fill: #4b3624; }
+  .altar-cap { margin: 0; padding: 10px 12px 11px; background: #fbf7ef; border-top: 1px solid var(--line); font-size: 11px; line-height: 1.6; color: var(--muted); word-break: keep-all; }
+  .altar-cap b { color: var(--ink-2); font-weight: 800; }
+  .trad-svg .ar-svg-row { cursor: pointer; outline: none; }
+  .trad-svg .ar-svg-row .row-hl { opacity: 0; transition: opacity .18s ease; }
+  .trad-svg .ar-svg-row.open .row-hl { opacity: 1; }
+  .trad-svg .ar-svg-row:active .row-hl { opacity: .55; }
+  .trad-svg .ar-svg-row:focus-visible .row-hl { opacity: .85; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  }
+</style>
+</head>
+<body>
+<main class="app">
+
+  <!-- ═════════ 상단 헤더 ═════════ -->
+  <header class="top">
+    <div class="brand-row">
+      <div class="brand">
+        <span class="brand-emoji" aria-hidden="true">🍀</span>
+        <span class="lab">클로버 랩</span>
+        <span class="no">4호</span>
+      </div>
+      <span class="top-chip">경조사 예절 가이드</span>
+    </div>
+    <div class="hero">
+      <h1>경조사·조문·제사</h1>
+      <p class="tagline">매번 헷갈리는 예절, 10초 만에 끝</p>
+    </div>
+    <p class="privacy" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#365c49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.6"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/><circle cx="12" cy="16" r="1.3" fill="#365c49"/></svg>
+      <span>입력 내용은 이 기기에서만 계산되며 어디에도 저장·전송되지 않아요.</span>
+    </p>
+  </header>
+
+  <!-- ═════════ 탭 ═════════ -->
+  <nav class="tabs" id="tabBar" role="tablist" aria-label="축의금·조의금, 조문 예의, 차례상·제사상 탭">
+    <button type="button" class="tab active" id="tab0" role="tab" aria-selected="true" aria-controls="pane0" tabindex="0">
+      <span class="tab-ic" aria-hidden="true">💸</span>
+      <span class="tab-tx">축의금·조의금</span>
+    </button>
+    <button type="button" class="tab" id="tab1" role="tab" aria-selected="false" aria-controls="pane1" tabindex="-1">
+      <span class="tab-ic" aria-hidden="true">🙏</span>
+      <span class="tab-tx">조문 예의</span>
+    </button>
+    <button type="button" class="tab" id="tab2" role="tab" aria-selected="false" aria-controls="pane2" tabindex="-1">
+      <span class="tab-ic" aria-hidden="true">🍚</span>
+      <span class="tab-tx">차례상·제사상</span>
+    </button>
+  </nav>
+  <p class="swipe-hint" id="swipeHint"><span class="sh l" aria-hidden="true">←</span><span>좌우로 밀거나 탭해서 넘겨요</span><span class="sh r" aria-hidden="true">→</span></p>
+
+  <!-- ═════════ 3개 탭 패널 (좌우 스와이프) ═════════ -->
+  <div class="pane-scroller" id="paneScroller">
+
+    <!-- ════════ TAB 1 · 축의금·조의금 ════════ -->
+    <section class="pane" id="pane0" role="tabpanel" aria-labelledby="tab0">
+      <div class="pane-head">
+        <h2 class="pane-title">💸 축의금·조의금</h2>
+        <p class="pane-sub">관계와 참석 여부만 고르면 금액과 봉투 쓰는 법까지 바로 나와요.</p>
+      </div>
+
+      <!-- 조건 고르기 -->
+      <div class="card form-card">
+        <div class="field">
+          <div class="f-label" id="lblKind">경조사 종류</div>
+          <div class="seg" role="group" aria-labelledby="lblKind" id="kindSeg">
+            <button type="button" class="seg-btn active" data-kind="wedding" aria-pressed="true">결혼식</button>
+            <button type="button" class="seg-btn" data-kind="funeral" aria-pressed="false">장례식</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="f-label" id="lblRel">관계</div>
+          <div class="chips cols3" role="group" aria-labelledby="lblRel" id="relChips">
+            <button type="button" class="chip active" data-rel="colleague" aria-pressed="true">직장 동료</button>
+            <button type="button" class="chip" data-rel="seniorjunior" aria-pressed="false">직장 선·후배</button>
+            <button type="button" class="chip" data-rel="acquaintance" aria-pressed="false">아는 지인·거래처</button>
+            <button type="button" class="chip" data-rel="friend" aria-pressed="false">친구</button>
+            <button type="button" class="chip" data-rel="closefriend" aria-pressed="false">친한 친구</button>
+            <button type="button" class="chip" data-rel="relative" aria-pressed="false">친척</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="f-label" id="lblAttend">참석 여부</div>
+          <div class="seg" role="group" aria-labelledby="lblAttend" id="attendSeg">
+            <button type="button" class="seg-btn active" data-attend="attend" aria-pressed="true">직접 참석</button>
+            <button type="button" class="seg-btn" data-attend="envelope" aria-pressed="false">봉투만 전달</button>
+          </div>
+        </div>
+        <div class="field" id="mealField">
+          <div class="f-label" id="lblMeal">식사 · 답례 <span class="f-note" id="mealOffNote" hidden>봉투만 전달이면 선택 없이 계산돼요</span></div>
+          <div class="seg" role="group" aria-labelledby="lblMeal" id="mealSeg">
+            <button type="button" class="seg-btn active" data-meal="meal" aria-pressed="true">식사함</button>
+            <button type="button" class="seg-btn" data-meal="noMeal" aria-pressed="false">식사 안 함·답례품</button>
+          </div>
+        </div>
+        <div class="market-row">
+          <div class="mr-tx">
+            <div class="mr-title">요즘 물가 기준</div>
+            <div class="mr-sub">끄면 예년 기준 금액으로 보여줘요.</div>
+          </div>
+          <button type="button" class="switch on" id="marketSwitch" role="switch" aria-checked="true" aria-label="요즘 물가 기준">
+            <span class="sw-track"><span class="knob"></span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 결과 카드 -->
+      <div class="result-card" id="resultCard">
+        <div class="rc-top">
+          <span class="rc-label">추천 금액</span>
+          <span class="rc-base" id="baseChip">요즘 물가 기준</span>
+        </div>
+        <div class="rc-cond" id="condSummary">결혼식 · 직장 동료 · 직접 참석 · 식사함</div>
+        <div class="rc-amount" aria-live="polite"><span class="rc-num" id="amtMain">10만</span><span class="rc-unit">원</span></div>
+        <div class="rc-won" id="amtSub">100,000원</div>
+        <p class="rc-reason" id="reasonText">요즘 물가 기준, 결혼식에 직접 참석해 식사까지 한다면 보통 10만 원선이 무난해요.</p>
+      </div>
+
+      <!-- 봉투 쓰는 법 -->
+      <div class="card env-card">
+        <div class="card-head">
+          <h3 class="card-title">봉투 쓰는 법</h3>
+          <p class="card-sub">앞면 글씨를 고르고, 소속·이름을 넣으면 뒷면에 바로 반영돼요.</p>
+        </div>
+
+        <div class="front-pick-wrap">
+          <div class="mini-label" id="lblFront">봉투 앞면 글씨</div>
+          <div class="front-chips" role="group" aria-labelledby="lblFront" id="frontChips"></div>
+        </div>
+
+        <div class="env-pair">
+          <div class="env-col">
+            <div class="envelope front wedding" id="envFront" role="img" aria-label="봉투 앞면 미리보기: 祝結婚">
+              <svg class="env-flap" viewBox="0 0 160 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L80 76 L160 0" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span class="env-front-text is-three" id="envFrontText">祝結婚</span>
+            </div>
+            <div class="env-cap">앞면</div>
+          </div>
+          <div class="env-col">
+            <div class="envelope back" id="envBack" role="img" aria-label="봉투 뒷면 미리보기">
+              <svg class="env-flap" viewBox="0 0 160 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L80 124 L160 200" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <div class="env-back-text">
+                <span class="eb-name" id="backName">홍길동</span>
+                <span class="eb-aff" id="backAff">클로버</span>
+              </div>
+            </div>
+            <div class="env-cap">뒷면 · 왼쪽 아래</div>
+          </div>
+        </div>
+
+        <div class="env-fields">
+          <label class="fld"><span class="fld-lbl">이름</span><input type="text" id="inpName" value="홍길동" maxlength="6" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="예: 홍길동"></label>
+          <label class="fld"><span class="fld-lbl">소속 (선택)</span><input type="text" id="inpAff" value="클로버" maxlength="12" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="예: 클로버 랩"></label>
+        </div>
+        <p class="env-help">뒷면 왼쪽 아래에 <b>이름을 세로로 크게</b>, <b>소속은 이름 오른쪽에 작게</b> 써요. 예시 값을 바꾸면 위 봉투에 바로 반영돼요.</p>
+
+        <div class="tips">
+          <div class="tips-title">알아두면 좋은 3가지</div>
+          <ol class="tip-list">
+            <li><b>5만 원 단위</b> — 요즘은 5만 원권 기준이라 5만·10만·15만·20만 원 단위로 넣는 게 일반적이에요.</li>
+            <li><b>지폐 종류</b> — 결혼식은 반듯한 새 지폐(신권), 장례식은 구겨진 헌 지폐보다 깔끔한 지폐로.</li>
+            <li><b>글씨 방향</b> — 앞면은 세로로 크게 한 줄, 뒷면은 이름을 왼쪽 아래에 세로로. 봉투는 풀로 붙이지 않아요.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ TAB 2 · 조문 예의 ════════ -->
+    <section class="pane" id="pane1" role="tabpanel" aria-labelledby="tab1">
+      <div class="pane-head">
+        <h2 class="pane-title">🙏 조문 예의</h2>
+        <p class="pane-sub">순서만 알면 어렵지 않아요. 헷갈릴 때 한 줄씩 확인하세요.</p>
+      </div>
+
+      <!-- 조문 순서 5단계 -->
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">조문 순서 5단계</h3>
+          <p class="card-sub">단계를 누르면 자세한 설명이 펼쳐져요.</p>
+        </div>
+        <div class="steps" id="condSteps">
+          <div class="step">
+            <button type="button" class="step-btn" id="stepBtn0" aria-expanded="true" aria-controls="stepBody0">
+              <span class="step-no">1</span>
+              <span class="step-tx"><b>복장</b><small>검정·무채색, 단정하게</small></span>
+              <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="step-body" id="stepBody0" role="region" aria-labelledby="stepBtn0">기본은 검정 정장·원피스지만, 정장이 없거나 안 맞으면 <b>어두운 무채색</b>으로 단정하게 입어도 괜찮아요. 검정·짙은 남색·진회색 슬랙스나 면바지에 검정 니트·셔츠·자켓, 어두운 양말과 구두(없으면 깔끔한 무채색 단화)면 충분해요. 화려한 색 옷·큰 장신구·진한 향수·원색 구두는 피해요.</div>
+          </div>
+          <div class="step">
+            <button type="button" class="step-btn" id="stepBtn1" aria-expanded="false" aria-controls="stepBody1">
+              <span class="step-no">2</span>
+              <span class="step-tx"><b>부의록 작성</b><small>입구 접수처에 소속·이름</small></span>
+              <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="step-body" id="stepBody1" role="region" aria-labelledby="stepBtn1" hidden>장례식장 입구의 부의록에 소속과 이름을 적어요. 조의금 봉투에는 미리 뒷면 왼쪽 아래에 이름을 적어 두면 좋아요. 조의금은 접수처에 맡기거나 유족에게 직접 드려요.</div>
+          </div>
+          <div class="step">
+            <button type="button" class="step-btn" id="stepBtn2" aria-expanded="false" aria-controls="stepBody2">
+              <span class="step-no">3</span>
+              <span class="step-tx"><b>헌화·분향</b><small>차례대로, 향은 한 번에</small></span>
+              <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="step-body" id="stepBody2" role="region" aria-labelledby="stepBtn2" hidden>조문객이 있으면 뒤에서 차례를 기다려요. 분향은 오른손으로 향을 잡아 불을 붙이고, 향로에는 두 손으로 받들거나 오른손으로 꽂아요. 기독교 등 분향하지 않는 곳에서는 헌화만 해요.</div>
+          </div>
+          <div class="step">
+            <button type="button" class="step-btn" id="stepBtn3" aria-expanded="false" aria-controls="stepBody3">
+              <span class="step-no">4</span>
+              <span class="step-tx"><b>절·묵념</b><small>영정에 절, 이어서 유족과 맞절</small></span>
+              <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="step-body" id="stepBody3" role="region" aria-labelledby="stepBtn3" hidden>유교식이라면 영정(고인) 앞에 한 번, 이어서 유족에게 맞절해요. 상주가 먼저 절하면 조문객이 답해요. 전통적으로 남자는 두 번·여자는 네 번이었지만 요즘은 남녀 모두 두 번이 일반적이에요. 기독교·불교 등에서는 절 대신 묵념·기도·합장으로 대신하기도 해요.</div>
+          </div>
+          <div class="step">
+            <button type="button" class="step-btn" id="stepBtn4" aria-expanded="false" aria-controls="stepBody4">
+              <span class="step-no">5</span>
+              <span class="step-tx"><b>유족 인사</b><small>“삼가 고인의 명복을 빕니다” 한마디</small></span>
+              <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="step-body" id="stepBody4" role="region" aria-labelledby="stepBtn4" hidden>유족에게 짧게 인사하고 “삼가 고인의 명복을 빕니다”라고 말해요. 악수나 포옹은 유족이 먼저 할 때만 해요. 너무 오래 머물지 말고 10~20분 정도가 적당해요.</div>
+          </div>
+        </div>
+        <p class="card-note">종교·집안 예법에 따라 순서가 다를 수 있어요. 헷갈리면 안내 직원에게 살짝 물어봐도 괜찮아요.</p>
+      </div>
+
+      <!-- 공수법 -->
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">공수법 — 손 위치</h3>
+          <p class="card-sub">축하(길사)인지 장례(흉사)인지 먼저 기억해요.</p>
+        </div>
+        <div class="gs-table" role="table" aria-label="공수법 손 위치 차이">
+          <div class="gs-row gs-head" role="row">
+            <span class="gs-cell gs-corner" role="columnheader"></span>
+            <span class="gs-cell" role="columnheader"><b>길사</b><small>축하·인사</small></span>
+            <span class="gs-cell" role="columnheader"><b>흉사</b><small>장례·조문</small></span>
+          </div>
+          <div class="gs-row" role="row">
+            <span class="gs-cell gs-who" role="rowheader">남성</span>
+            <div class="gs-cell gs-val" role="cell">
+              <div class="hand-diagram" aria-hidden="true"><span class="hd top">왼손</span><span class="hd bot">오른손</span></div>
+              <b>왼손이 위</b>
+            </div>
+            <div class="gs-cell gs-val" role="cell">
+              <div class="hand-diagram" aria-hidden="true"><span class="hd top">오른손</span><span class="hd bot">왼손</span></div>
+              <b>오른손이 위</b>
+            </div>
+          </div>
+          <div class="gs-row" role="row">
+            <span class="gs-cell gs-who" role="rowheader">여성</span>
+            <div class="gs-cell gs-val" role="cell">
+              <div class="hand-diagram" aria-hidden="true"><span class="hd top">오른손</span><span class="hd bot">왼손</span></div>
+              <b>오른손이 위</b>
+            </div>
+            <div class="gs-cell gs-val" role="cell">
+              <div class="hand-diagram" aria-hidden="true"><span class="hd top">왼손</span><span class="hd bot">오른손</span></div>
+              <b>왼손이 위</b>
+            </div>
+          </div>
+        </div>
+        <p class="gs-mnemonic">남성은 <b>길사=왼손 위, 흉사=오른손 위</b> — 여성은 그 반대예요.</p>
+        <p class="card-note">공수는 두 손을 포개어 예를 갖추는 자세예요. 기독교·불교 등에서는 공수·절 대신 합장·묵념·기도로 예를 갖추기도 해요. 확실하지 않으면 묵념이 무난해요.</p>
+      </div>
+
+      <!-- 해도 되는 말 / 피해야 할 말 -->
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">위로의 말, 조심할 말</h3>
+          <p class="card-sub">같은 마음도 말에 따라 상처가 되기도 해요.</p>
+        </div>
+        <div class="say-box good">
+          <div class="say-head"><span class="say-mark" aria-hidden="true">✓</span><b>해도 되는 말</b></div>
+          <ul class="say-list">
+            <li>“삼가 고인의 명복을 빕니다.”</li>
+            <li>“얼마나 상심이 크세요. 마음이 아픕니다.”</li>
+            <li>“고인의 좋은 모습 많이 기억하고 있어요.”</li>
+            <li>“필요한 일 있으면 언제든 말해 주세요.”</li>
+            <li>말없이 곁을 지키거나 손을 살며시 잡아 주기</li>
+          </ul>
+        </div>
+        <div class="say-box bad">
+          <div class="say-head"><span class="say-mark" aria-hidden="true">✕</span><b>피해야 할 말</b></div>
+          <ul class="say-list">
+            <li><b>“힘내세요” · “울지 마세요”</b> — 감정을 참으라는 말은 부담이 돼요.</li>
+            <li><b>“호상이네요” · “오래 사셨잖아요”</b> — 상주에 따라 상처가 될 수 있어요.</li>
+            <li><b>“어디서 어떻게 돌아가셨어요?”</b> — 사인을 캐묻지 않아요.</li>
+            <li><b>“나도 아팠는데…”</b> — 화제를 내 이야기로 돌리지 않아요.</li>
+            <li><b>“밥 많이 먹어요” · 큰 소리로 웃기 · 사진 찍기</b> — 분위기에 맞지 않아요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 종교별 차이 -->
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">종교별 조문 차이 3줄 요약</h3>
+        </div>
+        <div class="relig-list">
+          <div class="relig">
+            <span class="relig-tag">유교</span>
+            <p>절·향·제사 음식으로 예를 갖춰요. 영정 앞에 절한 뒤 유족과 맞절해요. 집안에 따라 묵념만 하기도 해요.</p>
+          </div>
+          <div class="relig">
+            <span class="relig-tag">기독교</span>
+            <p>절·향 대신 묵념과 기도로 추모해요. 헌화는 괜찮지만 분향·절은 피해요. “기도할게요”라는 위로가 자연스러워요.</p>
+          </div>
+          <div class="relig">
+            <span class="relig-tag">불교</span>
+            <p>향을 올리고 합장·묵념(또는 절)으로 추모해요. 영정 앞에 향 한 번, 유족에겐 합장 인사. “극락에 가시길” 같은 말을 쓰기도 해요.</p>
+          </div>
+        </div>
+        <p class="card-note">종교·집안에 따라 다르니, 확실하지 않으면 묵념이 무난해요.</p>
+      </div>
+
+      <!-- 복사 멘트 -->
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">바로 복사하는 문자·카톡 멘트</h3>
+          <p class="card-sub">○○에 이름만 넣어 보내세요. 버튼을 누르면 바로 복사돼요.</p>
+        </div>
+
+        <div class="msg-group-label">결혼 축하</div>
+        <div class="msg">
+          <p class="msg-text" id="m1">○○야, 결혼 진심으로 축하해! 두 사람의 새로운 시작을 응원할게. 오늘 정말 행복해 보여서 보기 좋았어.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m1" aria-label="결혼 축하 멘트 1 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+        <div class="msg">
+          <p class="msg-text" id="m2">결혼을 진심으로 축하드립니다. 서로 아끼며 오래오래 행복하시길 바랄게요. 오늘 기쁜 날 잘 축하받고 오세요.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m2" aria-label="결혼 축하 멘트 2 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="msg-group-label">장례 위로</div>
+        <div class="msg">
+          <p class="msg-text" id="m3">삼가 고인의 명복을 빕니다. 갑작스러운 소식에 마음이 무겁습니다. 조문이 늦어 죄송해요, 곧 찾아뵙겠습니다.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m3" aria-label="장례 위로 멘트 1 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+        <div class="msg">
+          <p class="msg-text" id="m4">삼가 고인의 명복을 빕니다. 깊은 애도와 위로의 마음을 전합니다. 힘든 시간 잘 이겨내시길 기도할게요.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m4" aria-label="장례 위로 멘트 2 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="msg-group-label">불참 죄송 + 마음 전달</div>
+        <div class="msg">
+          <span class="msg-tag">결혼식 불참</span>
+          <p class="msg-text" id="m5">결혼 축하드립니다! 아쉽게도 그날 참석하지 못해 너무 아쉬워요. 마음만이라도 축의금으로 전할게요. 두 분의 앞날을 진심으로 응원합니다.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m5" aria-label="결혼식 불참 멘트 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+        <div class="msg">
+          <span class="msg-tag">장례식 불참</span>
+          <p class="msg-text" id="m6">삼가 고인의 명복을 빕니다. 마음은 함께 가고 싶었지만 부득이하게 참석하지 못해 죄송합니다. 작은 마음이나마 조의금으로 전해요. 부디 마음 추스르시길 바랍니다.</p>
+          <div class="msg-foot">
+            <button type="button" class="copy-btn" data-copy="m6" aria-label="장례식 불참 멘트 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <span class="copy-lbl">복사</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ TAB 3 · 차례상·요즘 제사상 ════════ -->
+    <section class="pane" id="pane2" role="tabpanel" aria-labelledby="tab2">
+      <div class="pane-head">
+        <h2 class="pane-title">🍚 차례상 · 요즘 제사상</h2>
+        <p class="pane-sub">전통 배치는 한눈에, 요즘은 이렇게 간소하게 차려도 괜찮아요.</p>
+      </div>
+
+      <div class="mode-seg" role="group" aria-label="차례상 모드 선택">
+        <button type="button" class="mode-btn active" id="modeTrad" data-mode="trad" aria-pressed="true">전통 차례상</button>
+        <button type="button" class="mode-btn" id="modeSimple" data-mode="simple" aria-pressed="false">요즘 간소화 제사상</button>
+      </div>
+
+      <!-- 전통 차례상 -->
+      <div id="tradPanel">
+        <div class="card">
+          <div class="card-head">
+            <h3 class="card-title">전통 차례상 배치도</h3>
+            <p class="card-sub">제주가 신위를 바라보고 선 기준 — 위가 신위 쪽, 아래가 앞줄이에요. 그림이나 열을 누르면 강조되고 풀이가 보여요.</p>
+          </div>
+        <figure class="altar-fig" id="tradFig">
+          <svg class="altar-svg trad-svg" viewBox="0 0 340 528" role="group" aria-label="전통 차례상 상차림 그림. 각 열을 누르면 아래 풀이와 함께 강조돼요.">
+            <defs>
+              <linearGradient id="t-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4ecdc"/><stop offset="1" stop-color="#e7dcc6"/></linearGradient>
+              <linearGradient id="t-wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6e4a33"/><stop offset=".55" stop-color="#5b3a27"/><stop offset="1" stop-color="#4a2f21"/></linearGradient>
+              <linearGradient id="t-wood-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b6040"/><stop offset="1" stop-color="#68442d"/></linearGradient>
+              <linearGradient id="t-screen-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3b58"/><stop offset="1" stop-color="#1d2a43"/></linearGradient>
+              <linearGradient id="t-screen-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#243350"/><stop offset="1" stop-color="#18253e"/></linearGradient>
+              <radialGradient id="t-porc" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="#ffffff"/><stop offset=".62" stop-color="#f6f1e4"/><stop offset="1" stop-color="#e0d6bf"/></radialGradient>
+              <radialGradient id="t-rice" cx=".4" cy=".34" r=".8"><stop offset="0" stop-color="#fffef9"/><stop offset=".7" stop-color="#f4ecd8"/><stop offset="1" stop-color="#e3d6b8"/></radialGradient>
+              <radialGradient id="t-brass" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#f6dd9b"/><stop offset=".6" stop-color="#d9b264"/><stop offset="1" stop-color="#a87b33"/></radialGradient>
+              <radialGradient id="t-liquor" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#eab765"/><stop offset="1" stop-color="#b06a22"/></radialGradient>
+              <radialGradient id="t-broth" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f6dfa6"/><stop offset="1" stop-color="#dcb264"/></radialGradient>
+              <radialGradient id="t-broth-meat" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#c98f54"/><stop offset="1" stop-color="#96582a"/></radialGradient>
+              <radialGradient id="t-broth-veg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f3e2ae"/><stop offset="1" stop-color="#d6ba76"/></radialGradient>
+              <radialGradient id="t-broth-fish" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ecd9ae"/><stop offset="1" stop-color="#cdae74"/></radialGradient>
+              <radialGradient id="t-jeon" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#eec079"/><stop offset="1" stop-color="#b06c2a"/></radialGradient>
+              <radialGradient id="t-fishjeon" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f7d995"/><stop offset="1" stop-color="#d09a4a"/></radialGradient>
+              <radialGradient id="t-sikhye" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#dc9f48"/><stop offset="1" stop-color="#a2631f"/></radialGradient>
+              <radialGradient id="t-kimchi" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fbe9e2"/><stop offset="1" stop-color="#ecc9bd"/></radialGradient>
+              <radialGradient id="t-date" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#c05a42"/><stop offset="1" stop-color="#7d261b"/></radialGradient>
+              <radialGradient id="t-chestnut" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#b07c45"/><stop offset="1" stop-color="#774a26"/></radialGradient>
+              <radialGradient id="t-pear" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#fbf3cf"/><stop offset="1" stop-color="#d3bf85"/></radialGradient>
+              <radialGradient id="t-persimmon" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#f59f4a"/><stop offset="1" stop-color="#c2561a"/></radialGradient>
+              <radialGradient id="t-apple" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#e86a5a"/><stop offset="1" stop-color="#a32724"/></radialGradient>
+              <filter id="t-sh" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="2.2" stdDeviation="2" flood-color="#140b05" flood-opacity=".45"/></filter>
+              <g id="t-awjeon">
+                <path d="M9 0 Q5 -5 -5 -4.6 Q-8 -4.4 -8 0 Q-8 4.4 -5 4.6 Q5 5 9 0 Z" fill="url(#t-fishjeon)" stroke="#b6803c" stroke-width=".9"/>
+                <path d="M-8 -1 L-13 -4.6 L-13 4.6 L-8 1 Z" fill="#e9bd72" stroke="#b6803c" stroke-width=".9" stroke-linejoin="round"/>
+                <path d="M-3 -1.8 q4 -1.4 7.4 0" fill="none" stroke="#fff2cf" stroke-width=".9" stroke-linecap="round" opacity=".7"/>
+              </g>
+              <g id="t-bam">
+                <path d="M0 -6.6 L3.5 -4.2 L3.9 2.4 Q0 6.8 -3.9 2.4 L-3.5 -4.2 Z" fill="url(#t-chestnut)" stroke="#5e3a1d" stroke-width=".5"/>
+                <path d="M-2.2 -1.4 Q0 4.8 2.2 -1.4 Q0 -3 0 -6.2 Q0 -3 -2.2 -1.4 Z" fill="#d2a56c" opacity=".85"/>
+              </g>
+            </defs>
+
+            <!-- 배경 -->
+            <rect width="340" height="528" fill="url(#t-bg)"/>
+
+            <!-- 병풍 -->
+            <g>
+              <rect x="22" y="6" width="49.3" height="58" fill="url(#t-screen-a)" stroke="#0f1829" stroke-width=".8"/>
+              <rect x="71.3" y="6" width="49.3" height="58" fill="url(#t-screen-b)" stroke="#0f1829" stroke-width=".8"/>
+              <rect x="120.7" y="6" width="49.3" height="58" fill="url(#t-screen-a)" stroke="#0f1829" stroke-width=".8"/>
+              <rect x="170" y="6" width="49.3" height="58" fill="url(#t-screen-b)" stroke="#0f1829" stroke-width=".8"/>
+              <rect x="219.3" y="6" width="49.3" height="58" fill="url(#t-screen-a)" stroke="#0f1829" stroke-width=".8"/>
+              <rect x="268.7" y="6" width="49.3" height="58" fill="url(#t-screen-b)" stroke="#0f1829" stroke-width=".8"/>
+              <g fill="none" stroke="#c9a55c" stroke-width=".7" opacity=".55">
+                <rect x="26.5" y="10.5" width="40.3" height="49"/>
+                <rect x="75.8" y="10.5" width="40.3" height="49"/>
+                <rect x="125.2" y="10.5" width="40.3" height="49"/>
+                <rect x="174.5" y="10.5" width="40.3" height="49"/>
+                <rect x="223.8" y="10.5" width="40.3" height="49"/>
+                <rect x="273.2" y="10.5" width="40.3" height="49"/>
+              </g>
+              <g fill="none" stroke="#c9a55c" stroke-width=".9" opacity=".38">
+                <circle cx="46.7" cy="35" r="6.4"/><circle cx="96" cy="35" r="6.4"/><circle cx="145.3" cy="35" r="6.4"/>
+                <circle cx="194.7" cy="35" r="6.4"/><circle cx="244" cy="35" r="6.4"/><circle cx="293.3" cy="35" r="6.4"/>
+              </g>
+              <g fill="#c9a55c" opacity=".42">
+                <circle cx="46.7" cy="35" r="2.1"/><circle cx="96" cy="35" r="2.1"/><circle cx="145.3" cy="35" r="2.1"/>
+                <circle cx="194.7" cy="35" r="2.1"/><circle cx="244" cy="35" r="2.1"/><circle cx="293.3" cy="35" r="2.1"/>
+              </g>
+              <g stroke="#e0c07a" stroke-width="1" opacity=".5">
+                <line x1="71.3" y1="7" x2="71.3" y2="63"/><line x1="120.7" y1="7" x2="120.7" y2="63"/>
+                <line x1="170" y1="7" x2="170" y2="63"/><line x1="219.3" y1="7" x2="219.3" y2="63"/>
+                <line x1="268.7" y1="7" x2="268.7" y2="63"/>
+              </g>
+              <rect x="22" y="6" width="296" height="2.6" fill="#c9a55c" opacity=".4"/>
+              <rect x="22" y="61.4" width="296" height="2.6" fill="#c9a55c" opacity=".35"/>
+            </g>
+
+            <!-- 신위 (지방) -->
+            <g>
+              <rect x="146" y="30" width="48" height="59" rx="3" fill="#0e1726" opacity=".28"/>
+              <rect x="148" y="26" width="44" height="55" rx="3" fill="#fbf6ea" stroke="#c9bba0" stroke-width="1.2"/>
+              <rect x="151.5" y="29.5" width="37" height="48" rx="1.5" fill="none" stroke="#c9b68d" stroke-width=".7" opacity=".75"/>
+              <text x="170" y="49.5" text-anchor="middle" font-family="Hahmlet, 'Noto Serif KR', serif" font-size="17" font-weight="800" fill="#2b2218">神</text>
+              <text x="170" y="70" text-anchor="middle" font-family="Hahmlet, 'Noto Serif KR', serif" font-size="17" font-weight="800" fill="#2b2218">位</text>
+              <rect x="142" y="79" width="56" height="9" rx="2.5" fill="url(#t-wood-rim)" stroke="#432a1a" stroke-width="1"/>
+              <rect x="150" y="88" width="8" height="5" rx="1.5" fill="#54351f"/>
+              <rect x="182" y="88" width="8" height="5" rx="1.5" fill="#54351f"/>
+            </g>
+
+            <!-- 방향 안내 -->
+            <text x="20" y="82" font-size="10" font-weight="800" fill="#84704f">← 서쪽(왼)</text>
+            <text x="320" y="82" text-anchor="end" font-size="10" font-weight="800" fill="#84704f">동쪽(오른) →</text>
+
+            <!-- 나무 제사상 -->
+            <g>
+              <rect x="8" y="86" width="324" height="436" rx="16" fill="url(#t-wood-rim)" filter="url(#t-sh)"/>
+              <rect x="13" y="91" width="314" height="426" rx="12" fill="url(#t-wood)" stroke="#b5875a" stroke-opacity=".35" stroke-width="1"/>
+              <g fill="none" stroke="#e9c79a" stroke-opacity=".07" stroke-width="1.4" stroke-linecap="round">
+                <path d="M25 122 q45 -8 90 0 t90 0 t95 0"/>
+                <path d="M25 208 q50 7 96 0 t88 0 t96 0"/>
+                <path d="M25 294 q42 -7 86 0 t94 0 t91 0"/>
+                <path d="M25 380 q48 7 92 0 t90 0 t92 0"/>
+                <path d="M25 466 q44 -7 90 0 t90 0 t92 0"/>
+              </g>
+              <rect x="17" y="95" width="306" height="418" rx="10" fill="none" stroke="#e8c987" stroke-opacity=".2" stroke-width="1"/>
+            </g>
+
+            <!-- 1열 -->
+            <g class="ar-svg-row open" data-row="0" role="button" tabindex="0" aria-pressed="true" aria-label="1열 — 잔, 밥, 수저, 국">
+              <rect class="row-hl" x="16" y="102" width="308" height="76" rx="13" fill="none" stroke="#f0cf85" stroke-opacity=".24" stroke-width="6"/>
+              <rect class="row-hl" x="16" y="102" width="308" height="76" rx="13" fill="#f7e3b0" fill-opacity=".15" stroke="#f0cf85" stroke-width="2.5"/>
+              <rect x="16" y="102" width="308" height="76" rx="13" fill="transparent" pointer-events="all"/>
+
+              <g transform="translate(61,135)" filter="url(#t-sh)">
+                <circle r="17.5" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1"/>
+                <circle r="12.5" fill="url(#t-brass)" stroke="#8d6a2a" stroke-width=".9"/>
+                <circle r="9.8" fill="#5c3d16"/>
+                <circle r="8.4" fill="url(#t-liquor)"/>
+                <path d="M-5.6 -3.8 a7 7 0 0 1 5.4 -3.4" fill="none" stroke="#fff6dc" stroke-width="1.3" stroke-linecap="round" opacity=".85"/>
+              </g>
+
+              <g filter="url(#t-sh)">
+                <g transform="translate(159,120)">
+                  <circle r="11.5" fill="url(#t-porc)" stroke="#b9ac92" stroke-width="1.1"/>
+                  <circle r="8.6" fill="none" stroke="#cfc2a6" stroke-width=".8"/>
+                  <circle r="3.4" fill="url(#t-brass)" stroke="#8d6a2a" stroke-width=".8"/>
+                </g>
+                <g transform="translate(134,135)">
+                  <circle r="24" fill="url(#t-porc)" stroke="#a89b82" stroke-width="1.4"/>
+                  <circle r="19.5" fill="#c9bb9e"/>
+                  <circle r="17.2" fill="url(#t-rice)"/>
+                  <g fill="#fffef8" opacity=".85">
+                    <ellipse cx="-7" cy="-6" rx="2.6" ry="1.3" transform="rotate(28 -7 -6)"/>
+                    <ellipse cx="3" cy="-9" rx="2.6" ry="1.3" transform="rotate(-20 3 -9)"/>
+                    <ellipse cx="8" cy="1" rx="2.6" ry="1.3" transform="rotate(64 8 1)"/>
+                    <ellipse cx="-9" cy="4" rx="2.6" ry="1.3" transform="rotate(-44 -9 4)"/>
+                    <ellipse cx="0" cy="8" rx="2.6" ry="1.3" transform="rotate(12 0 8)"/>
+                    <ellipse cx="0" cy="-1" rx="2.6" ry="1.3" transform="rotate(-70 0 -1)"/>
+                  </g>
+                </g>
+              </g>
+
+              <g transform="translate(207,135)" filter="url(#t-sh)">
+                <rect x="-27" y="-16" width="54" height="32" rx="8" fill="#7a4a2c" stroke="#c79a5c" stroke-width="1"/>
+                <rect x="-23" y="-12" width="46" height="24" rx="5" fill="#5f3a22" opacity=".55"/>
+                <rect x="-20" y="-9.6" width="40" height="2.5" rx="1.2" fill="#ecd08a"/>
+                <rect x="-20" y="-5.6" width="40" height="2.5" rx="1.2" fill="#d9b565"/>
+                <ellipse cx="-12.5" cy="6" rx="6.6" ry="4.6" fill="url(#t-brass)" stroke="#8d6a2a" stroke-width=".5"/>
+                <rect x="-6.5" y="4.5" width="26.5" height="3" rx="1.5" fill="#d9b565"/>
+              </g>
+
+              <g transform="translate(280,135)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="19.5" fill="#ebe3cf"/>
+                <circle r="18" fill="url(#t-broth)"/>
+                <g fill="#fdf8ec" stroke="#e2d3ae" stroke-width=".6">
+                  <ellipse cx="-5" cy="-4" rx="6" ry="3.3" transform="rotate(-18 -5 -4)"/>
+                  <ellipse cx="6" cy="2.5" rx="6" ry="3.3" transform="rotate(14 6 2.5)"/>
+                  <ellipse cx="-2" cy="7.5" rx="5.5" ry="3.1" transform="rotate(-4 -2 7.5)"/>
+                </g>
+                <circle cx="7" cy="-7" r="1.7" fill="#6fa05a"/>
+                <circle cx="-9.5" cy="3.5" r="1.5" fill="#7fb068"/>
+                <circle cx="2" cy="-9" r="1.4" fill="#6fa05a"/>
+              </g>
+
+              <text class="dlb" x="61" y="170">잔</text>
+              <text class="dlb" x="134" y="170">밥</text>
+              <text class="dlb" x="207" y="170">수저</text>
+              <text class="dlb" x="280" y="170">국</text>
+            </g>
+
+            <!-- 2열 -->
+            <g class="ar-svg-row" data-row="1" role="button" tabindex="0" aria-pressed="false" aria-label="2열 — 국수, 육전, 어전, 떡">
+              <rect class="row-hl" x="16" y="182" width="308" height="76" rx="13" fill="none" stroke="#f0cf85" stroke-opacity=".24" stroke-width="6"/>
+              <rect class="row-hl" x="16" y="182" width="308" height="76" rx="13" fill="#f7e3b0" fill-opacity=".15" stroke="#f0cf85" stroke-width="2.5"/>
+              <rect x="16" y="182" width="308" height="76" rx="13" fill="transparent" pointer-events="all"/>
+
+              <g transform="translate(61,215)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="19.5" fill="#ebe3cf"/>
+                <circle r="18" fill="url(#t-broth)"/>
+                <g fill="none" stroke="#fdf4da" stroke-width="1.9" stroke-linecap="round" transform="rotate(18)">
+                  <path d="M-12.5 -1.5 a12.5 12.5 0 1 1 7.5 11.5"/>
+                  <path d="M-8.5 -1 a8.5 8.5 0 1 1 5 7.8"/>
+                  <path d="M-4.5 -0.5 a4.5 4.5 0 1 1 2.6 4.2"/>
+                </g>
+                <circle cx="9" cy="-8.5" r="1.7" fill="#6fa05a"/>
+                <rect x="-12" y="-11" width="4.4" height="2.2" rx="1.1" fill="#e09a4a" transform="rotate(24 -9 -9)"/>
+              </g>
+
+              <g transform="translate(134,215)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="20" fill="#f0ead9"/>
+                <g stroke="#b0702c" stroke-width="1.2">
+                  <circle cx="-8.5" cy="-5" r="6.6" fill="url(#t-jeon)"/>
+                  <circle cx="7.5" cy="-6" r="6.4" fill="url(#t-jeon)"/>
+                  <circle cx="-0.5" cy="6.5" r="6.6" fill="url(#t-jeon)"/>
+                </g>
+                <g fill="none" stroke="#f6d69e" stroke-width=".8" opacity=".55">
+                  <circle cx="-8.5" cy="-5" r="4.4"/><circle cx="7.5" cy="-6" r="4.2"/><circle cx="-0.5" cy="6.5" r="4.4"/>
+                </g>
+                <g fill="#fff1cf" opacity=".55">
+                  <ellipse cx="-10.4" cy="-7.5" rx="2.6" ry="1.4" transform="rotate(-25 -10.4 -7.5)"/>
+                  <ellipse cx="5.6" cy="-8.5" rx="2.6" ry="1.4" transform="rotate(-25 5.6 -8.5)"/>
+                  <ellipse cx="-2.4" cy="4" rx="2.6" ry="1.4" transform="rotate(-25 -2.4 4)"/>
+                </g>
+                <circle cx="1" cy="0" r="1.5" fill="#e0703a"/>
+                <circle cx="-7" cy="1" r="1.2" fill="#6fa05a"/>
+                <circle cx="8" cy="2" r="1.2" fill="#6fa05a"/>
+              </g>
+
+              <g transform="translate(207,215)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="20" fill="#f0ead9"/>
+                <use href="#t-awjeon" transform="translate(-4,-6) rotate(-14) scale(.68)"/>
+                <use href="#t-awjeon" transform="translate(5,-4) rotate(10) scale(.62)"/>
+                <use href="#t-awjeon" transform="translate(-1,7) rotate(-4) scale(.66)"/>
+                <circle cx="11" cy="-11" r="1.4" fill="#6fa05a"/>
+                <circle cx="-11" cy="10" r="1.4" fill="#e0703a"/>
+              </g>
+
+              <g transform="translate(280,215)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="20" fill="#f0ead9"/>
+                <g fill="#fdfaf0" stroke="#cfc1a0" stroke-width="1">
+                  <ellipse cx="-8.5" cy="-3.5" rx="6.4" ry="7.8" transform="rotate(-14 -8.5 -3.5)"/>
+                  <ellipse cx="3" cy="-6.5" rx="6.4" ry="7.8" transform="rotate(8 3 -6.5)"/>
+                  <ellipse cx="-3.5" cy="6.5" rx="6.4" ry="7.8" transform="rotate(-4 -3.5 6.5)"/>
+                  <ellipse cx="8.5" cy="4" rx="6.4" ry="7.8" transform="rotate(16 8.5 4)"/>
+                </g>
+                <g fill="#fffef9" opacity=".95">
+                  <ellipse cx="-10" cy="-5.4" rx="1.8" ry="3.2" transform="rotate(-14 -10 -5.4)"/>
+                  <ellipse cx="1.4" cy="-8.4" rx="1.8" ry="3.2" transform="rotate(8 1.4 -8.4)"/>
+                  <ellipse cx="-5" cy="3.6" rx="1.6" ry="2.8" transform="rotate(-4 -5 3.6)"/>
+                </g>
+              </g>
+
+              <text class="dlb" x="61" y="250">국수</text>
+              <text class="dlb" x="134" y="250">육전</text>
+              <text class="dlb" x="207" y="250">어전</text>
+              <text class="dlb" x="280" y="250">떡</text>
+            </g>
+
+            <!-- 3열 -->
+            <g class="ar-svg-row" data-row="2" role="button" tabindex="0" aria-pressed="false" aria-label="3열 — 육탕, 소탕, 어탕">
+              <rect class="row-hl" x="16" y="262" width="308" height="76" rx="13" fill="none" stroke="#f0cf85" stroke-opacity=".24" stroke-width="6"/>
+              <rect class="row-hl" x="16" y="262" width="308" height="76" rx="13" fill="#f7e3b0" fill-opacity=".15" stroke="#f0cf85" stroke-width="2.5"/>
+              <rect x="16" y="262" width="308" height="76" rx="13" fill="transparent" pointer-events="all"/>
+
+              <g transform="translate(76,291)" filter="url(#t-sh)">
+                <circle r="28" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+                <circle r="23.4" fill="#d8ccb2"/>
+                <circle r="21.4" fill="url(#t-broth-meat)"/>
+                <g fill="#8e5128" stroke="#6d3a18" stroke-width=".7">
+                  <rect x="-15" y="-11" width="13" height="8" rx="3.4" transform="rotate(-18 -8.5 -7)"/>
+                  <rect x="2" y="-12" width="13" height="8" rx="3.4" transform="rotate(12 8.5 -8)"/>
+                  <rect x="-8" y="2" width="13" height="8" rx="3.4" transform="rotate(-6 -1.5 6)"/>
+                  <rect x="5" y="4" width="11" height="7" rx="3" transform="rotate(22 10.5 7.5)"/>
+                </g>
+                <g fill="#f0c08a" opacity=".45">
+                  <ellipse cx="-9" cy="-12.6" rx="3.2" ry="1.3" transform="rotate(-18 -9 -12.6)"/>
+                  <ellipse cx="8" cy="-14" rx="3.2" ry="1.3" transform="rotate(12 8 -14)"/>
+                </g>
+                <circle cx="-15" cy="1" r="1.8" fill="#6fa05a"/>
+                <circle cx="15" cy="-3" r="1.8" fill="#7fb068"/>
+                <circle cx="-2" cy="-15" r="1.6" fill="#6fa05a"/>
+              </g>
+
+              <g transform="translate(170,291)" filter="url(#t-sh)">
+                <circle r="28" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+                <circle r="23.4" fill="#d8ccb2"/>
+                <circle r="21.4" fill="url(#t-broth-veg)"/>
+                <g fill="#fffdf5" stroke="#dfd2b1" stroke-width=".8">
+                  <rect x="-15" y="-9.5" width="9" height="9" rx="1.8" transform="rotate(-10 -10.5 -5)"/>
+                  <rect x="2" y="-13" width="9" height="9" rx="1.8" transform="rotate(8 6.5 -8.5)"/>
+                  <rect x="-5" y="3" width="9" height="9" rx="1.8" transform="rotate(4 -0.5 7.5)"/>
+                </g>
+                <path d="M8 3 q7 -4 11 2 q-5 4 -11 -2z" fill="#b78852" stroke="#8e6234" stroke-width=".6"/>
+                <path d="M-15 8 q4 -4 9 -1" fill="none" stroke="#5e8f4d" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 -5 q4 3 3 8" fill="none" stroke="#5e8f4d" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="-4" cy="-6" r="1.6" fill="#d9643a"/>
+              </g>
+
+              <g transform="translate(264,291)" filter="url(#t-sh)">
+                <circle r="28" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+                <circle r="23.4" fill="#d8ccb2"/>
+                <circle r="21.4" fill="url(#t-broth-fish)"/>
+                <g fill="#dfbd8a" stroke="#b58c56" stroke-width=".8">
+                  <path d="M-14 -5 q6 -6 13 -2 q3 3 -2 6 q-7 4 -11 -4z"/>
+                  <path d="M4 0 q7 -5 13 -1 q3 4 -3 6 q-8 3 -10 -5z"/>
+                  <path d="M-6 8 q6 -4 11 -1 q2 3 -3 5 q-6 2 -8 -4z"/>
+                </g>
+                <g fill="none" stroke="#556f45" stroke-width="1.9" stroke-linecap="round">
+                  <path d="M-13 6 q5 -5 10 -2"/>
+                  <path d="M7 -11 q4 3 2 7"/>
+                  <path d="M-2 -8 q5 1 6 5"/>
+                </g>
+                <circle cx="12" cy="8" r="1.7" fill="#7fb068"/>
+                <circle cx="-12" cy="-10" r="1.6" fill="#6fa05a"/>
+              </g>
+
+              <text class="dlb" x="76" y="332">육탕</text>
+              <text class="dlb" x="170" y="332">소탕</text>
+              <text class="dlb" x="264" y="332">어탕</text>
+            </g>
+
+            <!-- 4열 -->
+            <g class="ar-svg-row" data-row="3" role="button" tabindex="0" aria-pressed="false" aria-label="4열 — 포, 3색 나물, 나박김치, 식혜">
+              <rect class="row-hl" x="16" y="342" width="308" height="76" rx="13" fill="none" stroke="#f0cf85" stroke-opacity=".24" stroke-width="6"/>
+              <rect class="row-hl" x="16" y="342" width="308" height="76" rx="13" fill="#f7e3b0" fill-opacity=".15" stroke="#f0cf85" stroke-width="2.5"/>
+              <rect x="16" y="342" width="308" height="76" rx="13" fill="transparent" pointer-events="all"/>
+
+              <g transform="translate(61,375)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="20" fill="#f0ead9"/>
+                <g stroke="#8e5d2c" stroke-width=".7">
+                  <rect x="-13" y="-12" width="27" height="5.4" rx="2.7" fill="#cf9c60" transform="rotate(-4 0 -9.3)"/>
+                  <rect x="-12" y="-5.6" width="27" height="5.4" rx="2.7" fill="#bb8348" transform="rotate(2 0 -2.9)"/>
+                  <rect x="-13.5" y="0.8" width="27" height="5.4" rx="2.7" fill="#cf9c60" transform="rotate(-2 0 3.5)"/>
+                  <rect x="-12" y="7.2" width="27" height="5.4" rx="2.7" fill="#bb8348" transform="rotate(3 0 9.9)"/>
+                </g>
+                <g fill="#f6dcae" opacity=".8">
+                  <circle cx="-7" cy="-8.6" r=".8"/><circle cx="1" cy="-9.2" r=".8"/><circle cx="8" cy="-8.4" r=".8"/>
+                  <circle cx="-6" cy="-2.4" r=".8"/><circle cx="3" cy="-2.8" r=".8"/><circle cx="9" cy="-1.9" r=".8"/>
+                </g>
+              </g>
+
+              <g transform="translate(134,375)" filter="url(#t-sh)">
+                <circle r="25" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="21" fill="#f0ead9"/>
+                <g transform="translate(-8.5,1)">
+                  <circle r="7.6" fill="#5d8f4b"/>
+                  <g fill="none" stroke="#8fbd72" stroke-width="1.3" stroke-linecap="round">
+                    <path d="M-4 -2 q3 -3 6 -1"/><path d="M-4 2 q4 2 7 -1"/><path d="M-2 -5 q3 2 3 5"/>
+                  </g>
+                </g>
+                <g transform="translate(0.5,-6)">
+                  <circle r="7.4" fill="#e9dba0"/>
+                  <g fill="none" stroke="#fbf3d2" stroke-width="1.3" stroke-linecap="round">
+                    <path d="M-4 -1 q4 -2 7 0"/><path d="M-3 2 q4 1 7 -1"/>
+                  </g>
+                </g>
+                <g transform="translate(8.5,2)">
+                  <circle r="7.6" fill="#7a5630"/>
+                  <g fill="none" stroke="#a58251" stroke-width="1.3" stroke-linecap="round">
+                    <path d="M-4 -2 q4 -2 7 1"/><path d="M-3 2 q3 2 6 -1"/>
+                  </g>
+                </g>
+              </g>
+
+              <g transform="translate(207,375)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="19.5" fill="#ebe3cf"/>
+                <circle r="18" fill="url(#t-kimchi)"/>
+                <g fill="#fffaf2" stroke="#e0c5bc" stroke-width=".7">
+                  <rect x="-12" y="-8" width="8" height="8" rx="1.6" transform="rotate(-12 -8 -4)"/>
+                  <rect x="2" y="-10" width="8" height="8" rx="1.6" transform="rotate(10 6 -6)"/>
+                  <rect x="-5" y="2" width="8" height="8" rx="1.6" transform="rotate(4 -1 6)"/>
+                  <rect x="6" y="2" width="7.5" height="7.5" rx="1.6" transform="rotate(-8 9.5 5.5)"/>
+                </g>
+                <g fill="#d9533a">
+                  <rect x="-11" y="4" width="5" height="1.6" rx=".8" transform="rotate(30 -11 4)"/>
+                  <rect x="2" y="-3" width="5" height="1.6" rx=".8" transform="rotate(-20 2 -3)"/>
+                  <circle cx="10" cy="-4" r="1.3"/>
+                </g>
+                <g fill="none" stroke="#6fa05a" stroke-width="1.5" stroke-linecap="round">
+                  <path d="M-9 -10 q3 2 2 5"/><path d="M0 -1 q3 2 1 5"/>
+                </g>
+              </g>
+
+              <g transform="translate(280,375)" filter="url(#t-sh)">
+                <circle r="24" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+                <circle r="19.5" fill="#ebe3cf"/>
+                <circle r="18" fill="url(#t-sikhye)"/>
+                <g fill="#fdf6e6" opacity=".92">
+                  <ellipse cx="-6" cy="-5" rx="2.4" ry="1.2" transform="rotate(24 -6 -5)"/>
+                  <ellipse cx="5" cy="-7" rx="2.4" ry="1.2" transform="rotate(-16 5 -7)"/>
+                  <ellipse cx="8" cy="2" rx="2.4" ry="1.2" transform="rotate(60 8 2)"/>
+                  <ellipse cx="-8" cy="4" rx="2.4" ry="1.2" transform="rotate(-40 -8 4)"/>
+                  <ellipse cx="0" cy="8" rx="2.4" ry="1.2" transform="rotate(10 0 8)"/>
+                  <ellipse cx="-1" cy="-1" rx="2.2" ry="1.1" transform="rotate(-70 -1 -1)"/>
+                </g>
+                <circle cx="4" cy="4" r="1.5" fill="#f3e2b8"/>
+                <path d="M-11 -6 a13 13 0 0 1 7 -5.5" fill="none" stroke="#fff0cd" stroke-width="1.3" stroke-linecap="round" opacity=".55"/>
+              </g>
+
+              <text class="dlb" x="61" y="410">포</text>
+              <text class="dlb" x="134" y="410">3색 나물</text>
+              <text class="dlb" x="207" y="410">나박김치</text>
+              <text class="dlb" x="280" y="410">식혜</text>
+            </g>
+
+            <!-- 5열 -->
+            <g class="ar-svg-row" data-row="4" role="button" tabindex="0" aria-pressed="false" aria-label="5열 — 대추, 밤, 배, 감, 사과">
+              <rect class="row-hl" x="16" y="422" width="308" height="76" rx="13" fill="none" stroke="#f0cf85" stroke-opacity=".24" stroke-width="6"/>
+              <rect class="row-hl" x="16" y="422" width="308" height="76" rx="13" fill="#f7e3b0" fill-opacity=".15" stroke="#f0cf85" stroke-width="2.5"/>
+              <rect x="16" y="422" width="308" height="76" rx="13" fill="transparent" pointer-events="all"/>
+
+              <g transform="translate(46,455)" filter="url(#t-sh)">
+                <circle r="23" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.2"/>
+                <circle r="19" fill="#f0ead9"/>
+                <g fill="url(#t-date)" stroke="#6d2117" stroke-width=".5">
+                  <ellipse cx="-5.5" cy="-4.5" rx="5" ry="6.8" transform="rotate(-24 -5.5 -4.5)"/>
+                  <ellipse cx="5" cy="-4.5" rx="5" ry="6.8" transform="rotate(16 5 -4.5)"/>
+                  <ellipse cx="-4.5" cy="5" rx="5" ry="6.8" transform="rotate(14 -4.5 5)"/>
+                  <ellipse cx="5.5" cy="5" rx="5" ry="6.8" transform="rotate(-14 5.5 5)"/>
+                </g>
+                <g fill="#f0a58f" opacity=".55">
+                  <ellipse cx="-7" cy="-6.8" rx="1.4" ry="2.6" transform="rotate(-24 -7 -6.8)"/>
+                  <ellipse cx="3.4" cy="-6.8" rx="1.4" ry="2.6" transform="rotate(16 3.4 -6.8)"/>
+                  <ellipse cx="-6" cy="2.8" rx="1.4" ry="2.6" transform="rotate(14 -6 2.8)"/>
+                  <ellipse cx="4" cy="2.8" rx="1.4" ry="2.6" transform="rotate(-14 4 2.8)"/>
+                </g>
+              </g>
+
+              <g transform="translate(108,455)" filter="url(#t-sh)">
+                <circle r="23" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.2"/>
+                <circle r="19" fill="#f0ead9"/>
+                <use href="#t-bam" transform="translate(-5.5,-4.5) rotate(-8)"/>
+                <use href="#t-bam" transform="translate(5.5,-4.5) rotate(12)"/>
+                <use href="#t-bam" transform="translate(-5,5) rotate(4)"/>
+                <use href="#t-bam" transform="translate(5.5,5) rotate(-14)"/>
+              </g>
+
+              <g transform="translate(170,455)" filter="url(#t-sh)">
+                <circle r="23" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.2"/>
+                <circle r="19" fill="#f0ead9"/>
+                <circle cx="-3.5" cy="3" r="8.6" fill="url(#t-pear)" stroke="#b9a468" stroke-width=".6"/>
+                <circle cx="5.5" cy="-5.5" r="7.2" fill="url(#t-pear)" stroke="#b9a468" stroke-width=".6"/>
+                <path d="M5.5 -12.2 l0.6 -3" stroke="#7a5a32" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M6 -14.6 q4 -2 6 0.6 q-3 2 -6 -0.6z" fill="#6f9c56"/>
+                <g fill="#c4b27a" opacity=".7">
+                  <circle cx="-6" cy="1" r=".7"/><circle cx="-1.5" cy="5.5" r=".7"/><circle cx="3.6" cy="-3.3" r=".7"/>
+                </g>
+                <ellipse cx="-5.8" cy="-0.2" rx="2.2" ry="3.2" fill="#fffbe6" opacity=".6" transform="rotate(-24 -5.8 -0.2)"/>
+              </g>
+
+              <g transform="translate(232,455)" filter="url(#t-sh)">
+                <circle r="23" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.2"/>
+                <circle r="19" fill="#f0ead9"/>
+                <circle cx="-4.5" cy="3.5" r="8.4" fill="url(#t-persimmon)" stroke="#9c4414" stroke-width=".6"/>
+                <circle cx="5" cy="-4.5" r="7.8" fill="url(#t-persimmon)" stroke="#9c4414" stroke-width=".6"/>
+                <g fill="#6e6a3a">
+                  <path d="M5 -4.5 q-5.4 -2.4 -5.8 0 q3 2.2 5.8 0z"/>
+                  <path d="M5 -4.5 q5.4 -2.4 5.8 0 q-3 2.2 -5.8 0z"/>
+                  <path d="M5 -4.5 q-2 4.6 0 5.2 q2 -2.4 0 -5.2z"/>
+                  <path d="M5 -4.5 q-2 -3.6 0 -4.2 q2 2.4 0 4.2z"/>
+                </g>
+                <circle cx="5" cy="-4.5" r="1.3" fill="#4f4a26"/>
+                <ellipse cx="-7" cy="1.2" rx="2" ry="3" fill="#ffd9a6" opacity=".5" transform="rotate(-26 -7 1.2)"/>
+              </g>
+
+              <g transform="translate(294,455)" filter="url(#t-sh)">
+                <circle r="23" fill="url(#t-porc)" stroke="#c6bba2" stroke-width="1.2"/>
+                <circle r="19" fill="#f0ead9"/>
+                <circle cx="-4.5" cy="3.5" r="8.4" fill="url(#t-apple)" stroke="#86201d" stroke-width=".6"/>
+                <circle cx="5" cy="-4.5" r="7.8" fill="url(#t-apple)" stroke="#86201d" stroke-width=".6"/>
+                <path d="M5 -11.8 l0.5 -2.6" stroke="#6b4526" stroke-width="1.3" stroke-linecap="round"/>
+                <path d="M5.4 -13.6 q3.6 -2 5.4 0.4 q-2.6 1.8 -5.4 -0.4z" fill="#6f9c56"/>
+                <ellipse cx="-7" cy="1.2" rx="2" ry="3" fill="#ffb8ad" opacity=".55" transform="rotate(-26 -7 1.2)"/>
+                <ellipse cx="3.2" cy="-6.6" rx="1.8" ry="2.6" fill="#ffb8ad" opacity=".5" transform="rotate(-26 3.2 -6.6)"/>
+              </g>
+
+              <text class="dlb" x="46" y="490">대추</text>
+              <text class="dlb" x="108" y="490">밤</text>
+              <text class="dlb" x="170" y="490">배</text>
+              <text class="dlb" x="232" y="490">감</text>
+              <text class="dlb" x="294" y="490">사과</text>
+            </g>
+          </svg>
+          <figcaption class="altar-cap">위가 신위 쪽, 제주가 바라보는 쪽이 아래예요. 제주 기준으로 <b>왼쪽이 서(西)·오른쪽이 동(東)</b> — 과일은 왼쪽부터 대추·밤·배·감(조율이시)에 붉은 사과는 오른쪽(홍동백서), 생선(어전·어탕)은 오른쪽·고기(육전·육탕)는 왼쪽(어동육서), 포는 왼쪽·식혜는 오른쪽(좌포우혜)에 놓았어요.</figcaption>
+        </figure>
+          <div class="altar-board" id="altarBoard">
+            <div class="altar-end">↑ 신위 쪽</div>
+
+            <div class="altar-row-wrap open">
+              <button type="button" class="altar-row r1" aria-expanded="true" aria-controls="arDesc0">
+                <span class="ar-no">1열</span>
+                <span class="ar-items"><span class="dish">밥</span><span class="dish">국</span><span class="dish">수저</span><span class="dish">잔</span></span>
+                <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+              </button>
+              <div class="ar-desc" id="arDesc0">신위 바로 앞줄이에요. 밥과 국을 가운데에 놓고, 수저와 술잔을 옆에 둬요.</div>
+            </div>
+
+            <div class="altar-row-wrap r2">
+              <button type="button" class="altar-row r2" aria-expanded="false" aria-controls="arDesc1">
+                <span class="ar-no">2열</span>
+                <span class="ar-items"><span class="dish">국수</span><span class="dish">육전·어전</span><span class="dish">떡</span></span>
+                <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+              </button>
+              <div class="ar-desc" id="arDesc1" hidden>국수·떡·전(육전·어전)을 놓아요. “면·전·떡” 순서로 기억하면 쉬워요.</div>
+            </div>
+
+            <div class="altar-row-wrap r3">
+              <button type="button" class="altar-row r3" aria-expanded="false" aria-controls="arDesc2">
+                <span class="ar-no">3열</span>
+                <span class="ar-items"><span class="dish">육탕</span><span class="dish">소탕</span><span class="dish">어탕</span></span>
+                <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+              </button>
+              <div class="ar-desc" id="arDesc2" hidden>탕은 세 가지 — 육탕(고기탕)·소탕(두부·채소탕)·어탕(생선탕)이 기본이에요.</div>
+            </div>
+
+            <div class="altar-row-wrap r4">
+              <button type="button" class="altar-row r4" aria-expanded="false" aria-controls="arDesc3">
+                <span class="ar-no">4열</span>
+                <span class="ar-items"><span class="dish">포</span><span class="dish">나물</span><span class="dish">김치</span><span class="dish">식혜</span></span>
+                <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+              </button>
+              <div class="ar-desc" id="arDesc3" hidden>포·나물·김치·식혜. “좌포우혜” — 포는 왼쪽, 식혜는 오른쪽에 놓아요.</div>
+            </div>
+
+            <div class="altar-row-wrap r5">
+              <button type="button" class="altar-row r5" aria-expanded="false" aria-controls="arDesc4">
+                <span class="ar-no">5열</span>
+                <span class="ar-items"><span class="dish">대추·밤·배·감</span><span class="dish">붉은 과일</span><span class="dish">흰 과일</span></span>
+                <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+              </button>
+              <div class="ar-desc" id="arDesc4" hidden>제일 앞줄은 과일이에요. 왼쪽부터 대추·밤·배·감(조율이시), 붉은 과일은 오른쪽·흰 과일은 왼쪽(홍동백서)에 놓아요. 신위를 바라볼 때 오른쪽이 동쪽이에요.</div>
+            </div>
+
+            <div class="altar-end">↓ 앞줄 (제주 자리)</div>
+          </div>
+          <p class="card-note">차례는 명절에 간단히 올리는 약식 제사예요. 복숭아, 고추·마늘, ‘치’ 자가 들어간 생선(꽁치·갈치·삼치)은 전통적으로 쓰지 않았어요.</p>
+        </div>
+
+        <button type="button" class="ghost-btn" id="regionToggle" aria-expanded="false" aria-controls="regionPanel">
+          <span class="rt-label">지역별 차이 보기</span>
+          <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>
+        </button>
+
+        <div class="card region-panel" id="regionPanel" hidden>
+          <div class="card-head">
+            <h3 class="card-title">지역별 차이</h3>
+            <p class="card-sub">흔히 이야기되는 경향일 뿐, 집안마다 다르고 정답은 없어요.</p>
+          </div>
+          <div class="region">
+            <b>서울·경기</b>
+            <p>해산물은 적고 육고기 요리를 많이 올려요. 통북어·굴비와 녹두전이 대표적이에요. 담백하고 가지런하게 차리는 집이 많아요.</p>
+          </div>
+          <div class="region">
+            <b>영남</b>
+            <p>생선·해산물을 풍성하게 올려요. 경북은 돔배기(상어고기 산적), 안동은 식혜가 잘 알려져 있어요. 문어를 올리는 집도 많아요.</p>
+          </div>
+          <div class="region">
+            <b>호남</b>
+            <p>재료가 풍부해 상이 화려한 편이에요. 홍어·꼬막·낙지 같은 해산물이 자주 올라요. 전 종류도 넉넉하게 차려요.</p>
+          </div>
+          <div class="region">
+            <b>충청</b>
+            <p>경기·영남·호남이 맞닿아 지역마다 달라요. 내륙은 배추전·무적처럼 소박한 부침이 많아요. 건어물·말린 생선을 쓰는 집도 있어요.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 요즘 간소화 제사상 -->
+      <div id="simplePanel" hidden>
+        <div class="card">
+          <div class="card-head">
+            <h3 class="card-title">요즘 간소화 제사상</h3>
+            <p class="card-sub"><b>고인이 평소 좋아하시던 음식 + 정성</b> — 가짓수보다 마음이 먼저예요.</p>
+          </div>
+        <figure class="altar-fig" id="modFig">
+          <svg class="altar-svg mod-svg" viewBox="0 0 340 400" role="img" aria-label="요즘 간소화 제사상 상차림 그림. 밥·국·수저·물잔과 모둠전, 제철 과일, 훈제 삼겹살, 치킨, 커피, 빵이 차려져 있어요.">
+            <defs>
+              <linearGradient id="m-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f0e3"/><stop offset="1" stop-color="#eee3cf"/></linearGradient>
+              <linearGradient id="m-wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7c796"/><stop offset=".55" stop-color="#d6ac75"/><stop offset="1" stop-color="#c99c63"/></linearGradient>
+              <linearGradient id="m-wood-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcb684"/><stop offset="1" stop-color="#bf9259"/></linearGradient>
+              <radialGradient id="m-porc" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="#ffffff"/><stop offset=".62" stop-color="#f7f2e6"/><stop offset="1" stop-color="#e2d8c2"/></radialGradient>
+              <radialGradient id="m-rice" cx=".4" cy=".34" r=".8"><stop offset="0" stop-color="#fffef9"/><stop offset=".7" stop-color="#f4ecd8"/><stop offset="1" stop-color="#e3d6b8"/></radialGradient>
+              <radialGradient id="m-brass" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#f6dd9b"/><stop offset=".6" stop-color="#d9b264"/><stop offset="1" stop-color="#a87b33"/></radialGradient>
+              <radialGradient id="m-water" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#d6eef8"/><stop offset="1" stop-color="#93c3d6"/></radialGradient>
+              <radialGradient id="m-broth" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f3dca4"/><stop offset="1" stop-color="#dcb56a"/></radialGradient>
+              <radialGradient id="m-jeon" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#e6b266"/><stop offset="1" stop-color="#a9682b"/></radialGradient>
+              <radialGradient id="m-squash" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f4e7a6"/><stop offset="1" stop-color="#dcc670"/></radialGradient>
+              <radialGradient id="m-chicken" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#e5a652"/><stop offset="1" stop-color="#ab6524"/></radialGradient>
+              <radialGradient id="m-meat" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#c8846e"/><stop offset="1" stop-color="#8d4938"/></radialGradient>
+              <radialGradient id="m-bread" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#e8bb7d"/><stop offset="1" stop-color="#c08a4b"/></radialGradient>
+              <radialGradient id="m-apple" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#e86a5a"/><stop offset="1" stop-color="#a32724"/></radialGradient>
+              <radialGradient id="m-tangerine" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#f9a94f"/><stop offset="1" stop-color="#d0671d"/></radialGradient>
+              <radialGradient id="m-grape" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#9a6ab8"/><stop offset="1" stop-color="#5b3673"/></radialGradient>
+              <radialGradient id="m-coffee" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#6b4227"/><stop offset="1" stop-color="#2f1a0e"/></radialGradient>
+              <filter id="m-sh" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="2.2" stdDeviation="2" flood-color="#2a1a0a" flood-opacity=".32"/></filter>
+            </defs>
+
+            <rect width="340" height="400" fill="url(#m-bg)"/>
+
+            <!-- 사진 액자 -->
+            <g>
+              <rect x="146" y="10" width="48" height="58" rx="3" fill="#2a1a0a" opacity=".2"/>
+              <rect x="148" y="6" width="44" height="54" rx="3" fill="#6b4e36" stroke="#4c3523" stroke-width="1"/>
+              <rect x="152" y="10" width="36" height="46" fill="#f6efe0"/>
+              <circle cx="170" cy="27" r="7" fill="#c7b79e"/>
+              <path d="M156 54 q3.5 -15 14 -15 q10.5 0 14 15 z" fill="#c7b79e"/>
+              <rect x="152" y="10" width="36" height="46" fill="none" stroke="#c9b68d" stroke-width=".7"/>
+            </g>
+
+            <!-- 밝은 원목 식탁 -->
+            <g>
+              <rect x="8" y="64" width="324" height="330" rx="16" fill="url(#m-wood-rim)" filter="url(#m-sh)"/>
+              <rect x="13" y="69" width="314" height="320" rx="12" fill="url(#m-wood)" stroke="#fff1d6" stroke-opacity=".5" stroke-width="1"/>
+              <g fill="none" stroke="#9a6d3c" stroke-opacity=".12" stroke-width="1.4" stroke-linecap="round">
+                <path d="M25 100 q45 -7 90 0 t90 0 t95 0"/>
+                <path d="M25 196 q50 7 96 0 t88 0 t96 0"/>
+                <path d="M25 298 q42 -7 86 0 t94 0 t91 0"/>
+                <path d="M25 372 q48 7 92 0 t90 0 t92 0"/>
+              </g>
+              <rect x="17" y="73" width="306" height="312" rx="10" fill="none" stroke="#fff4dc" stroke-opacity=".45" stroke-width="1"/>
+            </g>
+
+            <!-- 1줄: 물잔 · 밥 · 수저 · 국 -->
+            <g transform="translate(61,104)" filter="url(#m-sh)">
+              <circle r="15.5" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1"/>
+              <circle r="11.5" fill="#dcecf1" stroke="#a9c4cd" stroke-width="1"/>
+              <circle r="9" fill="url(#m-water)"/>
+              <path d="M-5 -3.4 a6 6 0 0 1 4.4 -3" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity=".9"/>
+            </g>
+
+            <g transform="translate(134,104)" filter="url(#m-sh)">
+              <circle r="24" fill="url(#m-porc)" stroke="#a89b82" stroke-width="1.4"/>
+              <circle r="19.5" fill="#c9bb9e"/>
+              <circle r="17.2" fill="url(#m-rice)"/>
+              <g fill="#fffef8" opacity=".85">
+                <ellipse cx="-7" cy="-6" rx="2.6" ry="1.3" transform="rotate(28 -7 -6)"/>
+                <ellipse cx="3" cy="-9" rx="2.6" ry="1.3" transform="rotate(-20 3 -9)"/>
+                <ellipse cx="8" cy="1" rx="2.6" ry="1.3" transform="rotate(64 8 1)"/>
+                <ellipse cx="-9" cy="4" rx="2.6" ry="1.3" transform="rotate(-44 -9 4)"/>
+                <ellipse cx="0" cy="8" rx="2.6" ry="1.3" transform="rotate(12 0 8)"/>
+                <ellipse cx="0" cy="-1" rx="2.6" ry="1.3" transform="rotate(-70 0 -1)"/>
+              </g>
+            </g>
+
+            <g transform="translate(207,104)" filter="url(#m-sh)">
+              <rect x="-27" y="-16" width="54" height="32" rx="8" fill="#7a4a2c" stroke="#c79a5c" stroke-width="1"/>
+              <rect x="-23" y="-12" width="46" height="24" rx="5" fill="#5f3a22" opacity=".55"/>
+              <rect x="-20" y="-9.6" width="40" height="2.5" rx="1.2" fill="#ecd08a"/>
+              <rect x="-20" y="-5.6" width="40" height="2.5" rx="1.2" fill="#d9b565"/>
+              <ellipse cx="-12.5" cy="6" rx="6.6" ry="4.6" fill="url(#m-brass)" stroke="#8d6a2a" stroke-width=".5"/>
+              <rect x="-6.5" y="4.5" width="26.5" height="3" rx="1.5" fill="#d9b565"/>
+            </g>
+
+            <g transform="translate(280,104)" filter="url(#m-sh)">
+              <circle r="24" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+              <circle r="19.5" fill="#ebe3cf"/>
+              <circle r="18" fill="url(#m-broth)"/>
+              <g fill="#fffdf5" stroke="#dfd2b1" stroke-width=".7">
+                <rect x="-11" y="-9" width="7.5" height="7.5" rx="1.6" transform="rotate(-10 -7.2 -5.2)"/>
+                <rect x="3" y="-9" width="7.5" height="7.5" rx="1.6" transform="rotate(10 6.7 -5.2)"/>
+                <rect x="-4" y="3" width="7.5" height="7.5" rx="1.6" transform="rotate(4 -0.2 6.7)"/>
+              </g>
+              <circle cx="7" cy="-8" r="1.7" fill="#6fa05a"/>
+              <circle cx="-10" cy="4" r="1.5" fill="#7fb068"/>
+              <circle cx="-1" cy="-10" r="1.4" fill="#6fa05a"/>
+            </g>
+
+            <text class="dlb" x="61" y="140">물잔</text>
+            <text class="dlb" x="134" y="140">밥</text>
+            <text class="dlb" x="207" y="140">수저</text>
+            <text class="dlb" x="280" y="140">국</text>
+
+            <!-- 2줄: 제철 과일 · 모둠전 · 빵 -->
+            <g transform="translate(66,196)" filter="url(#m-sh)">
+              <circle r="34" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+              <circle r="28.5" fill="#f0ead9"/>
+              <circle cx="-9" cy="-9" r="9.6" fill="url(#m-apple)" stroke="#86201d" stroke-width=".6"/>
+              <ellipse cx="-11.8" cy="-12.4" rx="2.4" ry="3.4" fill="#ffb8ad" opacity=".55" transform="rotate(-28 -11.8 -12.4)"/>
+              <path d="M-9 -18.6 l0.5 -2.6" stroke="#6b4526" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M-8.6 -20.4 q3.6 -2 5.4 0.4 q-2.6 1.8 -5.4 -0.4z" fill="#6f9c56"/>
+              <circle cx="11" cy="-8" r="8.4" fill="url(#m-tangerine)" stroke="#a84f14" stroke-width=".6"/>
+              <ellipse cx="8.6" cy="-10.6" rx="2" ry="2.8" fill="#ffd9a6" opacity=".5" transform="rotate(-26 8.6 -10.6)"/>
+              <path d="M11 -16 q3.4 -2.2 5.4 0.2 q-3 2 -5.4 -0.2z" fill="#5f8f4c"/>
+              <g fill="url(#m-grape)" stroke="#4b2c5c" stroke-width=".4">
+                <circle cx="-4" cy="6" r="4"/><circle cx="3.6" cy="4.4" r="4"/><circle cx="10.4" cy="7" r="4"/>
+                <circle cx="-0.4" cy="11.6" r="4"/><circle cx="7" cy="12.4" r="4"/><circle cx="3.4" cy="17.6" r="3.8"/>
+                <circle cx="-7.6" cy="12.6" r="3.6"/>
+              </g>
+              <path d="M3.6 0.8 l1.2 -3.4" stroke="#6b4526" stroke-width="1.3" stroke-linecap="round"/>
+              <ellipse cx="-7" cy="5" rx="1.4" ry="1.8" fill="#d9b8e8" opacity=".5"/>
+            </g>
+
+            <g transform="translate(170,196)" filter="url(#m-sh)">
+              <circle r="34" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+              <circle r="28.5" fill="#f0ead9"/>
+              <circle cx="-13" cy="-10" r="8" fill="url(#m-squash)" stroke="#5f8f43" stroke-width="2.2"/>
+              <circle cx="14" cy="-11" r="7.4" fill="url(#m-squash)" stroke="#5f8f43" stroke-width="2"/>
+              <circle cx="1" cy="-12" r="7.6" fill="url(#m-jeon)" stroke="#8c5322" stroke-width=".7"/>
+              <circle cx="-9" cy="7" r="7.8" fill="url(#m-jeon)" stroke="#8c5322" stroke-width=".7"/>
+              <circle cx="11" cy="8" r="7.8" fill="url(#m-jeon)" stroke="#8c5322" stroke-width=".7"/>
+              <ellipse cx="1" cy="12" rx="8.4" ry="5.4" fill="#6d8f4e" stroke="#4a6a35" stroke-width="1" transform="rotate(-8 1 12)"/>
+              <path d="M-20 -2 q6 -4 12 -1 q3 2 -1 4 q-7 3 -11 -3z" fill="#e7c07a" stroke="#b07a35" stroke-width=".6"/>
+              <circle cx="-1" cy="-2" r="1.5" fill="#d9643a"/>
+              <circle cx="6" cy="-3" r="1.3" fill="#6fa05a"/>
+            </g>
+
+            <g transform="translate(272,196)" filter="url(#m-sh)">
+              <circle r="30" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+              <circle r="25" fill="#f0ead9"/>
+              <g transform="translate(-4,-9) rotate(-24)">
+                <rect x="-15" y="-5.6" width="30" height="11.2" rx="5.6" fill="url(#m-bread)" stroke="#9a6a34" stroke-width=".7"/>
+                <g stroke="#f6dfb4" stroke-width="1.6" stroke-linecap="round" opacity=".85">
+                  <path d="M-8 -3 l4 5"/><path d="M-1 -3 l4 5"/><path d="M6 -3 l4 5"/>
+                </g>
+              </g>
+              <circle cx="10" cy="4" r="9.6" fill="url(#m-bread)" stroke="#9a6a34" stroke-width=".7"/>
+              <path d="M4.4 4 q5.6 -3.6 11.2 0 M10 -5.6 l0 19.2" fill="none" stroke="#a8743c" stroke-width="1" opacity=".55"/>
+              <ellipse cx="6.5" cy="0.4" rx="2.6" ry="2" fill="#ffe9c4" opacity=".5"/>
+              <rect x="-14" y="5" width="14" height="12" rx="2.6" fill="#efd19a" stroke="#b5813f" stroke-width="1.8" transform="rotate(-10 -7 11)"/>
+              <circle cx="-1" cy="14" r="1.1" fill="#8a5a2c"/><circle cx="5" cy="15.5" r="1.1" fill="#8a5a2c"/>
+            </g>
+
+            <text class="dlb" x="66" y="244">제철 과일</text>
+            <text class="dlb" x="170" y="244">모둠전</text>
+            <text class="dlb" x="272" y="244">빵</text>
+
+            <!-- 3줄: 훈제 삼겹살 · 치킨 · 아메리카노 -->
+            <g transform="translate(66,298)" filter="url(#m-sh)">
+              <circle r="34" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+              <circle r="28.5" fill="#f0ead9"/>
+              <g transform="translate(-5,-12) rotate(-10)">
+                <rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="url(#m-meat)" stroke="#7c3f30" stroke-width=".8"/>
+                <path d="M-10 -2 q8 -1.6 15 0" fill="none" stroke="#f3d0bc" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <g transform="translate(7,-8) rotate(8)">
+                <rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="url(#m-meat)" stroke="#7c3f30" stroke-width=".8"/>
+                <path d="M-10 -2 q8 -1.6 15 0" fill="none" stroke="#f3d0bc" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <g transform="translate(-7,1) rotate(-4)">
+                <rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="url(#m-meat)" stroke="#7c3f30" stroke-width=".8"/>
+                <path d="M-10 -2 q8 -1.6 15 0" fill="none" stroke="#f3d0bc" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <g transform="translate(6,7) rotate(10)">
+                <rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="url(#m-meat)" stroke="#7c3f30" stroke-width=".8"/>
+                <path d="M-10 -2 q8 -1.6 15 0" fill="none" stroke="#f3d0bc" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <g transform="translate(-1,15) rotate(-6)">
+                <rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="url(#m-meat)" stroke="#7c3f30" stroke-width=".8"/>
+                <path d="M-10 -2 q8 -1.6 15 0" fill="none" stroke="#f3d0bc" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <g fill="#5f8f4c">
+                <ellipse cx="-19" cy="-11" rx="3.4" ry="1.6" transform="rotate(-30 -19 -11)"/>
+                <ellipse cx="19" cy="-13" rx="3.4" ry="1.6" transform="rotate(40 19 -13)"/>
+              </g>
+            </g>
+
+            <g transform="translate(170,298)" filter="url(#m-sh)">
+              <circle r="34" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.4"/>
+              <circle r="28.5" fill="#f0ead9"/>
+              <g stroke="#8f4f1a" stroke-width=".8">
+                <path d="M8 -19 q11 -4 13 5 q2 8 -7 9 q-11 1 -12 -6 q-1 -6 6 -8z" fill="url(#m-chicken)"/>
+                <path d="M-21 5 q9 -8 17 -1 q5 6 -3 10 q-10 5 -15 -2 q-2 -4 1 -7z" fill="url(#m-chicken)"/>
+                <path d="M-8 14 q10 -5 18 1 q5 5 -3 9 q-10 5 -15 -1 q-3 -5 0 -9z" fill="url(#m-chicken)"/>
+                <path d="M9 9 q9 -5 14 1 q4 5 -2 9 q-8 4 -13 -1 q-3 -5 1 -9z" fill="url(#m-chicken)"/>
+              </g>
+              <g transform="translate(-12,-8) rotate(-34)">
+                <rect x="4" y="-2.9" width="9" height="5.8" rx="2.9" fill="#f8eed8" stroke="#b08a58" stroke-width=".7"/>
+                <circle cx="13.4" cy="0" r="3.5" fill="#f8eed8" stroke="#b08a58" stroke-width=".7"/>
+                <ellipse cx="-5" cy="0" rx="11.5" ry="8.6" fill="url(#m-chicken)" stroke="#8f4f1a" stroke-width=".8"/>
+                <g fill="#f2c07c" opacity=".6"><circle cx="-9" cy="-3" r="1.4"/><circle cx="-3" cy="2" r="1.2"/><circle cx="-7" cy="3" r="1.2"/><circle cx="0" cy="-2" r="1.3"/></g>
+              </g>
+              <g fill="#f4c888" opacity=".55"><circle cx="10" cy="-11" r="1.5"/><circle cx="-13" cy="6" r="1.4"/><circle cx="2" cy="18" r="1.5"/><circle cx="15" cy="12" r="1.3"/></g>
+              <circle cx="-19" cy="-16" r="1.5" fill="#d9643a"/>
+              <circle cx="19" cy="-17" r="1.5" fill="#6fa05a"/>
+            </g>
+
+            <g transform="translate(268,298)" filter="url(#m-sh)">
+              <circle r="24" fill="url(#m-porc)" stroke="#c6bba2" stroke-width="1.3"/>
+              <circle r="19" fill="#f0ead9"/>
+              <path d="M14 -7 q11 7 0 14" fill="none" stroke="#cfc5b0" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M14 -7 q11 7 0 14" fill="none" stroke="#f4efe3" stroke-width="2.4" stroke-linecap="round"/>
+              <circle r="15.5" fill="#fdfbf6" stroke="#b9b09c" stroke-width="1.3"/>
+              <circle r="12.6" fill="url(#m-coffee)"/>
+              <circle r="12.6" fill="none" stroke="#9c6a3e" stroke-width="1.4" opacity=".6"/>
+              <path d="M-6 -6 a8 8 0 0 1 5 -3.4" fill="none" stroke="#e8c9a6" stroke-width="1.4" stroke-linecap="round" opacity=".55"/>
+            </g>
+
+            <text class="dlb" x="66" y="346">훈제 삼겹살</text>
+            <text class="dlb" x="170" y="346">치킨</text>
+            <text class="dlb" x="268" y="346">아메리카노</text>
+          </svg>
+          <figcaption class="altar-cap">정해진 배치나 가짓수는 없어요. 밥·국·수저·물 한 잔을 한가운데 두고, 고인이 좋아하시던 메뉴(훈제 삼겹살·치킨·커피·빵)를 곁들이면 충분해요.</figcaption>
+        </figure>
+          <div class="simple-grid">
+            <div class="dish-card">
+              <span class="dk">기본</span>
+              <span class="dn">제철 과일</span>
+              <span class="dd">사과·귤·포도 등 1~2가지</span>
+            </div>
+            <div class="dish-card">
+              <span class="dk">기본</span>
+              <span class="dn">따뜻한 밥·국</span>
+              <span class="dd">평소 즐기던 국 하나면 충분</span>
+            </div>
+            <div class="dish-card">
+              <span class="dk">기본</span>
+              <span class="dn">모둠전</span>
+              <span class="dd">마트 모둠전도 그대로 OK</span>
+            </div>
+            <div class="dish-card">
+              <span class="dk">기본</span>
+              <span class="dn">물 한 잔</span>
+              <span class="dd">깨끗한 물로 정갈하게</span>
+            </div>
+            <div class="dish-card fav">
+              <span class="dk">좋아하시던 메뉴</span>
+              <span class="dn">훈제 삼겹살</span>
+              <span class="dd">손 덜 가는 메인 요리로 딱</span>
+            </div>
+            <div class="dish-card fav">
+              <span class="dk">좋아하시던 메뉴</span>
+              <span class="dn">치킨</span>
+              <span class="dd">좋아하시던 메뉴라면 OK</span>
+            </div>
+            <div class="dish-card fav">
+              <span class="dk">좋아하시던 메뉴</span>
+              <span class="dn">커피</span>
+              <span class="dd">생전에 즐겨 마시던 한 잔</span>
+            </div>
+            <div class="dish-card fav">
+              <span class="dk">좋아하시던 메뉴</span>
+              <span class="dn">빵</span>
+              <span class="dd">떡 대신, 좋아하던 빵으로</span>
+            </div>
+          </div>
+          <p class="card-note">정해진 가짓수는 없어요. 생전에 즐겨 드시던 메뉴 하나면 충분히 정성스러워요.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3 class="card-title">준비 체크리스트</h3>
+            <p class="card-sub" id="chkCount">0 / 8 준비됨</p>
+          </div>
+          <div class="chk-list" id="chkList">
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">따뜻한 밥과 국 (또는 좋아하던 한 끼)</span>
+              <span class="chk-badge must">필수</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">고인이 좋아하던 음식 1~2가지</span>
+              <span class="chk-badge must">필수</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">제철 과일 1~2가지</span>
+              <span class="chk-badge must">필수</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">깨끗한 물 한 잔</span>
+              <span class="chk-badge must">필수</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">모둠전·떡 같은 곁들임</span>
+              <span class="chk-badge opt">선택</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">커피·빵 같은 후식</span>
+              <span class="chk-badge opt">선택</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">술잔 (음주를 안 하셨다면 생략)</span>
+              <span class="chk-badge opt">선택</span>
+            </button>
+            <button type="button" class="chk" role="checkbox" aria-checked="false">
+              <span class="chk-box" aria-hidden="true"></span>
+              <span class="chk-tx">향·촛불 (종교·집안에 맞게)</span>
+              <span class="chk-badge opt">선택</span>
+            </button>
+          </div>
+          <p class="card-note">체크는 이 화면에서만 쓰는 표시예요. 어디에도 저장되지 않아요.</p>
+        </div>
+      </div>
+
+      <!-- 지방 안내 -->
+      <div class="card paper-card">
+        <div class="card-head">
+          <h3 class="card-title">지방(紙榜) 간단 안내</h3>
+          <p class="card-sub">제사 때 고인의 신위를 대신하는 종이예요.</p>
+        </div>
+        <div class="jibang">
+          <div class="jb-row"><span class="jb-who">아버지</span><span class="jb-tx">顯考 學生 府君 神位</span></div>
+          <div class="jb-row"><span class="jb-who">어머니</span><span class="jb-tx">顯妣 孺人 ○○氏 神位</span></div>
+          <div class="jb-row"><span class="jb-who">조부모</span><span class="jb-tx">顯祖考 · 顯祖妣</span></div>
+        </div>
+        <p class="jb-note">백지에 한자로 세로로 적고, 생전 직함이 있으면 ‘學生’ 대신 그 직함을 써요. 요즘은 지방을 쓰지 않거나 고인의 사진·이름으로 대신하는 집도 많아요.</p>
+      </div>
+
+      <div class="closing">
+        <p class="closing-main">형식보다 마음이 우선이에요.</p>
+        <p class="closing-sub">정해진 답은 없어요. 고인을 기억하는 마음이 가장 중요하고, 집안이 편한 방식이면 충분해요.</p>
+      </div>
+    </section>
+  </div><!-- /#paneScroller -->
+
+  <footer class="foot">예절·금액은 지역·집안·친분에 따라 달라질 수 있어요.</footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function reduceMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  /* ════════════════════════════════════════════
+     탭 · 좌우 스와이프 · 활성 탭 높이 동기화
+     ════════════════════════════════════════════ */
+  var TAB_COUNT = 3;
+  var scroller = $('#paneScroller');
+  var panes = [$('#pane0'), $('#pane1'), $('#pane2')];
+  var tabs = [$('#tab0'), $('#tab1'), $('#tab2')];
+  var state = { tab: 0, progUntil: 0 };
+  var settleTimer = null;
+  var resizeTimer = null;
+
+  function paneIndexOf() {
+    if (!scroller || !scroller.clientWidth) return 0;
+    var i = Math.round(scroller.scrollLeft / scroller.clientWidth);
+    if (i < 0) i = 0;
+    if (i > TAB_COUNT - 1) i = TAB_COUNT - 1;
+    return i;
+  }
+
+  // 활성 탭 높이에 스크롤 컨테이너 높이를 맞춰, 비활성(더 긴) 탭 때문에 아래에 빈 여백이 생기지 않게 함
+  function syncPaneHeight(idx) {
+    if (!scroller) return;
+    var active = panes[idx];
+    if (!active) return;
+    var h = active.scrollHeight;
+    if (h > 0) scroller.style.height = (h + 4) + 'px';
+  }
+
+  function syncTabs(idx) {
+    for (var i = 0; i < tabs.length; i++) {
+      var on = i === idx;
+      tabs[i].classList.toggle('active', on);
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      tabs[i].tabIndex = on ? 0 : -1;
+    }
+  }
+
+  function goTab(idx, opts) {
+    var o = opts || {};
+    if (idx < 0) idx = 0;
+    if (idx > TAB_COUNT - 1) idx = TAB_COUNT - 1;
+    state.tab = idx;
+    syncTabs(idx);
+    var left = idx * scroller.clientWidth;
+    if (o.smooth && !reduceMotion()) {
+      state.progUntil = performance.now() + 520;
+      scroller.scrollTo({ left: left, behavior: 'smooth' });
+    } else {
+      state.progUntil = 0;
+      scroller.scrollLeft = left;
+    }
+    window.requestAnimationFrame(function () { syncPaneHeight(idx); });
+  }
+
+  function initScroller() {
+    if (!scroller) return;
+    if (typeof ResizeObserver !== 'undefined') {
+      var ro = new ResizeObserver(function () {
+        syncPaneHeight(state.tab);
+      });
+      for (var i = 0; i < panes.length; i++) {
+        if (panes[i]) ro.observe(panes[i]);
+      }
+    }
+
+    scroller.addEventListener('scroll', function () {
+      if (performance.now() < state.progUntil) return;
+      var idx = paneIndexOf();
+      if (state.tab !== idx) {
+        state.tab = idx;
+        syncTabs(idx);
+      }
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(function () {
+        state.tab = paneIndexOf();
+        syncTabs(state.tab);
+        syncPaneHeight(state.tab);
+      }, 120);
+    }, { passive: true });
+
+    for (var t = 0; t < tabs.length; t++) {
+      (function (i) {
+        tabs[i].addEventListener('click', function () {
+          if (state.tab === i) {
+            window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' });
+            return;
+          }
+          goTab(i, { smooth: true });
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        });
+        tabs[i].addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            var n = (i + 1) % TAB_COUNT;
+            goTab(n, {});
+            tabs[n].focus();
+          } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var p = (i + TAB_COUNT - 1) % TAB_COUNT;
+            goTab(p, {});
+            tabs[p].focus();
+          }
+        });
+      })(t);
+    }
+
+    // 스와이프 보조: 스크롤 영역·입력 컨트롤 밖(헤더·탭 안내 등)에서 가로로 밀어도 넘어가게
+    var EDGE = 24, MIN_DX = 60, SLOPE = 1.4;
+    var IGNORE_SEL = 'input, select, textarea, button, a, [contenteditable], #paneScroller';
+    var sx = 0, sy = 0, tid = null, skip = false;
+
+    document.addEventListener('touchstart', function (e) {
+      tid = null; skip = false;
+      if (!e.touches || e.touches.length !== 1) { skip = true; return; }
+      var tt = e.touches[0];
+      if (tt.clientX < EDGE || tt.clientX > window.innerWidth - EDGE) { skip = true; return; }
+      var el = e.target;
+      if (el && el.closest && el.closest(IGNORE_SEL)) { skip = true; return; }
+      sx = tt.clientX; sy = tt.clientY; tid = tt.identifier;
+    }, { passive: true });
+
+    document.addEventListener('touchend', function (e) {
+      if (skip || tid === null) { tid = null; skip = false; return; }
+      var id = tid; tid = null;
+      var tt = null;
+      for (var k = 0; k < e.changedTouches.length; k++) {
+        if (e.changedTouches[k].identifier === id) { tt = e.changedTouches[k]; break; }
+      }
+      if (!tt) return;
+      var dx = tt.clientX - sx, dy = tt.clientY - sy;
+      if (Math.abs(dx) < MIN_DX || Math.abs(dx) <= Math.abs(dy) * SLOPE) return;
+      if (dx < 0) goTab(state.tab + 1, {});
+      else goTab(state.tab - 1, {});
+    }, { passive: true });
+
+    document.addEventListener('touchcancel', function () { tid = null; skip = false; }, { passive: true });
+
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        scroller.scrollLeft = state.tab * scroller.clientWidth;
+        syncPaneHeight(state.tab);
+      }, 120);
+    });
+
+    syncTabs(0);
+    syncPaneHeight(0);
+    window.requestAnimationFrame(function () { syncPaneHeight(state.tab); });
+    setTimeout(function () { syncPaneHeight(state.tab); }, 180);
+    setTimeout(function () { syncPaneHeight(state.tab); }, 700);
+  }
+
+  /* ════════════════════════════════════════════
+     TAB 1 · 축의금·조의금
+     ════════════════════════════════════════════ */
+  var REL_LABEL = {
+    colleague: '직장 동료',
+    seniorjunior: '직장 선·후배',
+    acquaintance: '아는 지인·거래처',
+    friend: '친구',
+    closefriend: '친한 친구',
+    relative: '친척'
+  };
+
+  // 단위: 만 원 — [직접 참석+식사함, 직접 참석+식사 안 함·답례품, 봉투만 전달]
+  var TABLE = {
+    wedding: {
+      market: {
+        colleague: [10, 5, 5],
+        seniorjunior: [10, 5, 5],
+        acquaintance: [10, 5, 5],
+        friend: [10, 5, 5],
+        closefriend: [20, 15, 10],
+        relative: [20, 15, 10]
+      },
+      classic: {
+        colleague: [5, 5, 5],
+        seniorjunior: [5, 5, 5],
+        acquaintance: [5, 5, 5],
+        friend: [10, 5, 5],
+        closefriend: [10, 5, 5],
+        relative: [10, 5, 5]
+      }
+    },
+    funeral: {
+      market: {
+        colleague: [10, 5, 5],
+        seniorjunior: [10, 5, 5],
+        acquaintance: [5, 5, 5],
+        friend: [10, 5, 5],
+        closefriend: [20, 15, 10],
+        relative: [20, 15, 10]
+      },
+      classic: {
+        colleague: [5, 5, 5],
+        seniorjunior: [5, 5, 5],
+        acquaintance: [5, 5, 5],
+        friend: [5, 5, 5],
+        closefriend: [10, 5, 5],
+        relative: [10, 5, 5]
+      }
+    }
+  };
+
+  var FRONT_OPTS = {
+    wedding: ['祝結婚', '祝華婚', '축 결혼'],
+    funeral: ['賻儀', '謹弔', '부의', '근조']
+  };
+  var FRONT_DEFAULT = { wedding: '祝結婚', funeral: '賻儀' };
+
+  var money = {
+    kind: 'wedding',
+    rel: 'colleague',
+    attend: 'attend',
+    meal: 'meal',
+    market: true,
+    front: FRONT_DEFAULT.wedding
+  };
+
+  function getAmount() {
+    var t = TABLE[money.kind][money.market ? 'market' : 'classic'][money.rel];
+    if (money.attend === 'envelope') return t[2];
+    return money.meal === 'meal' ? t[0] : t[1];
+  }
+
+  function wonText(man) {
+    return (man * 10000).toLocaleString('ko-KR') + '원';
+  }
+
+  function buildReason(amt) {
+    var isW = money.kind === 'wedding';
+    var kindName = isW ? '결혼식' : '장례식';
+    var s;
+    if (!money.market) {
+      if (money.attend === 'envelope') {
+        s = '예년 기준 ' + kindName + '에 봉투만 전달한다면 ' + amt + '만 원선이었어요. 지금 기준으로 보려면 “요즘 물가 기준”을 켜 보세요.';
+      } else if (money.meal === 'meal') {
+        s = '예년 기준 ' + kindName + '에 직접 참석해 식사까지 한다면 ' + amt + '만 원선이 무난했어요. 지금 기준으로 보려면 “요즘 물가 기준”을 켜 보세요.';
+      } else {
+        s = '예년 기준 ' + kindName + '에 참석하되 식사는 안 한다면 ' + amt + '만 원선이 부담 없었어요. 지금 기준으로 보려면 “요즘 물가 기준”을 켜 보세요.';
+      }
+      return s;
+    }
+    if (money.attend === 'envelope') {
+      s = isW
+        ? '요즘 물가 기준, 결혼식에 봉투만 전달할 때는 ' + amt + '만 원이 무난해요. 직접 가지 못하는 만큼 부담을 덜어요.'
+        : '요즘 물가 기준, 장례식에 봉투만 전달할 때는 ' + amt + '만 원이 무난해요. 조문이 어렵다면 마음만 전해도 괜찮아요.';
+    } else if (money.meal === 'meal') {
+      s = isW
+        ? '요즘 물가 기준, 결혼식에 직접 참석해 식사까지 한다면 보통 ' + amt + '만 원선이 무난해요.'
+        : '요즘 물가 기준, 장례식에 직접 조문하고 식사까지 한다면 보통 ' + amt + '만 원선이 무난해요.';
+    } else {
+      s = isW
+        ? '요즘 물가 기준, 결혼식에 참석하지만 식사는 안 한다면 ' + amt + '만 원선이 부담 없어요.'
+        : '요즘 물가 기준, 장례식에 조문하지만 식사는 안 한다면 ' + amt + '만 원선이 부담 없어요.';
+    }
+    if (money.rel === 'closefriend') {
+      s += ' 친한 친구라면 10만~20만 원 사이에서 형편껏 정해도 좋아요.';
+    } else if (money.rel === 'relative') {
+      s += ' 친척은 가까운 정도에 따라 10만~20만 원 사이로 달라질 수 있어요.';
+    } else if (money.rel === 'acquaintance' && money.kind === 'funeral') {
+      s += ' 아는 지인이라면 5만 원도 충분하고, 거래처라면 10만 원선도 무난해요.';
+    }
+    return s;
+  }
+
+  function renderFrontChips() {
+    var wrap = $('#frontChips');
+    if (!wrap) return;
+    wrap.innerHTML = '';
+    var opts = FRONT_OPTS[money.kind];
+    for (var i = 0; i < opts.length; i++) {
+      (function (txt) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'f-chip' + (txt === money.front ? ' active' : '');
+        b.textContent = txt;
+        b.setAttribute('aria-pressed', txt === money.front ? 'true' : 'false');
+        b.addEventListener('click', function () {
+          money.front = txt;
+          var all = $$('.f-chip', wrap);
+          for (var j = 0; j < all.length; j++) {
+            var on = all[j].textContent === txt;
+            all[j].classList.toggle('active', on);
+            all[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
+          updateEnvelopeFront();
+        });
+        wrap.appendChild(b);
+      })(opts[i]);
+    }
+  }
+
+  function updateEnvelopeFront() {
+    var env = $('#envFront');
+    var tx = $('#envFrontText');
+    if (!env || !tx) return;
+    var isW = money.kind === 'wedding';
+    env.classList.toggle('wedding', isW);
+    env.classList.toggle('funeral', !isW);
+    tx.textContent = money.front;
+    var len = money.front.replace(/\s/g, '').length;
+    tx.classList.toggle('is-two', len <= 2);
+    tx.classList.toggle('is-three', len === 3);
+    tx.classList.toggle('is-four', len >= 4);
+    env.setAttribute('aria-label', '봉투 앞면 미리보기: ' + money.front);
+  }
+
+  var lastAmt = null;
+  function updateMoney() {
+    var amt = getAmount();
+    var numEl = $('#amtMain');
+    numEl.textContent = amt.toLocaleString('ko-KR') + '만';
+    if (lastAmt !== null && lastAmt !== amt) {
+      numEl.classList.remove('bump');
+      void numEl.offsetWidth;
+      numEl.classList.add('bump');
+    }
+    lastAmt = amt;
+    $('#amtSub').textContent = wonText(amt);
+    $('#baseChip').textContent = money.market ? '요즘 물가 기준' : '예년 기준';
+
+    var parts = [
+      money.kind === 'wedding' ? '결혼식' : '장례식',
+      REL_LABEL[money.rel],
+      money.attend === 'attend' ? '직접 참석' : '봉투만 전달'
+    ];
+    if (money.attend === 'attend') {
+      parts.push(money.meal === 'meal' ? '식사함' : '식사 안 함·답례품');
+    }
+    $('#condSummary').textContent = parts.join(' · ');
+    $('#reasonText').textContent = buildReason(amt);
+
+    var off = money.attend === 'envelope';
+    $('#mealField').classList.toggle('is-off', off);
+    $('#mealOffNote').hidden = !off;
+    var mealBtns = $$('#mealSeg .seg-btn');
+    for (var i = 0; i < mealBtns.length; i++) {
+      mealBtns[i].disabled = off;
+      mealBtns[i].setAttribute('aria-disabled', off ? 'true' : 'false');
+    }
+
+    updateEnvelopeFront();
+  }
+
+  function wireSeg(sel, attr, key, after) {
+    var btns = $$(sel + ' .seg-btn');
+    for (var i = 0; i < btns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          if (btn.disabled) return;
+          money[key] = btn.getAttribute(attr);
+          for (var j = 0; j < btns.length; j++) {
+            var on = btns[j] === btn;
+            btns[j].classList.toggle('active', on);
+            btns[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
+          if (after) after();
+          updateMoney();
+        });
+      })(btns[i]);
+    }
+  }
+
+  function syncBack() {
+    var nm = $('#inpName').value.trim();
+    var aff = $('#inpAff').value.trim();
+    var nEl = $('#backName');
+    var aEl = $('#backAff');
+    nEl.textContent = nm || '이름';
+    nEl.classList.toggle('is-empty', !nm);
+    aEl.textContent = aff || '소속';
+    aEl.classList.toggle('is-empty', !aff);
+  }
+
+  function initMoney() {
+    wireSeg('#kindSeg', 'data-kind', 'kind', function () {
+      money.front = FRONT_DEFAULT[money.kind];
+      renderFrontChips();
+    });
+    wireSeg('#attendSeg', 'data-attend', 'attend');
+    wireSeg('#mealSeg', 'data-meal', 'meal');
+
+    var relBtns = $$('#relChips .chip');
+    for (var i = 0; i < relBtns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          money.rel = btn.getAttribute('data-rel');
+          for (var j = 0; j < relBtns.length; j++) {
+            var on = relBtns[j] === btn;
+            relBtns[j].classList.toggle('active', on);
+            relBtns[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
+          updateMoney();
+        });
+      })(relBtns[i]);
+    }
+
+    var sw = $('#marketSwitch');
+    sw.addEventListener('click', function () {
+      money.market = !money.market;
+      sw.classList.toggle('on', money.market);
+      sw.setAttribute('aria-checked', money.market ? 'true' : 'false');
+      updateMoney();
+    });
+
+    $('#inpName').addEventListener('input', syncBack);
+    $('#inpAff').addEventListener('input', syncBack);
+
+    renderFrontChips();
+    syncBack();
+    updateMoney();
+  }
+
+  /* ════════════════════════════════════════════
+     TAB 2 · 조문 예의 (아코디언 + 복사)
+     ════════════════════════════════════════════ */
+  function initCondolence() {
+    var stepBtns = $$('#condSteps .step-btn');
+    for (var i = 0; i < stepBtns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          var wasOpen = btn.getAttribute('aria-expanded') === 'true';
+          for (var j = 0; j < stepBtns.length; j++) {
+            var b = stepBtns[j];
+            var body = document.getElementById(b.getAttribute('aria-controls'));
+            var open = b === btn && !wasOpen;
+            b.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (body) body.hidden = !open;
+          }
+          window.requestAnimationFrame(function () { syncPaneHeight(state.tab); });
+        });
+      })(stepBtns[i]);
+    }
+
+    var toast = $('#toast');
+    var toastTimer = null;
+    var toastMsg = function (text) {
+      toast.textContent = text;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 1700);
+    };
+
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function selectText(el) {
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (err) { /* selection is only a fallback */ }
+    }
+
+    function copyFrom(id, btn) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var text = el.textContent.trim();
+      var lbl = btn.querySelector('.copy-lbl');
+      var btnTimer = null;
+      function finish(ok) {
+        if (ok) {
+          toastMsg('복사됨!');
+          btn.classList.add('copied');
+          if (lbl) lbl.textContent = '복사됨!';
+          clearTimeout(btnTimer);
+          btnTimer = setTimeout(function () {
+            btn.classList.remove('copied');
+            if (lbl) lbl.textContent = '복사';
+          }, 1700);
+        } else {
+          selectText(el);
+          toastMsg('길게 눌러 복사해 주세요.');
+        }
+      }
+      // 미니앱 화면에서는 브라우저 클립보드 API가 없거나 거부되므로
+      // 탭 동작 안에서 바로 되는 선택·복사(execCommand)를 먼저 시도하고,
+      // 그것도 안 되면 멘트를 선택해 주어 길게 눌러 복사할 수 있게 한다.
+      if (legacyCopy(text)) { finish(true); return; }
+      finish(false);
+    }
+
+    var copyBtns = $$('.copy-btn');
+    for (var k = 0; k < copyBtns.length; k++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          copyFrom(btn.getAttribute('data-copy'), btn);
+        });
+      })(copyBtns[k]);
+    }
+  }
+
+  /* ════════════════════════════════════════════
+     TAB 3 · 차례상·요즘 제사상
+     ════════════════════════════════════════════ */
+  function initAncestral() {
+    // 모드 전환
+    var modeBtns = $$('.mode-btn');
+    function setMode(mode) {
+      for (var i = 0; i < modeBtns.length; i++) {
+        var on = modeBtns[i].getAttribute('data-mode') === mode;
+        modeBtns[i].classList.toggle('active', on);
+        modeBtns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      $('#tradPanel').hidden = mode !== 'trad';
+      $('#simplePanel').hidden = mode !== 'simple';
+      window.requestAnimationFrame(function () { syncPaneHeight(state.tab); });
+      setTimeout(function () { syncPaneHeight(state.tab); }, 60);
+    }
+    for (var m = 0; m < modeBtns.length; m++) {
+      (function (btn) {
+        btn.addEventListener('click', function () { setMode(btn.getAttribute('data-mode')); });
+      })(modeBtns[m]);
+    }
+
+    // 전통 차례상: 열 아코디언 + 그림 양방향 연동
+    var altarBtns = $$('#altarBoard .altar-row');
+    var svgRows = $$('#tradFig .ar-svg-row');
+    function setOpenRow(idx) {
+      for (var j = 0; j < altarBtns.length; j++) {
+        var b = altarBtns[j];
+        var desc = document.getElementById(b.getAttribute('aria-controls'));
+        var open = j === idx;
+        b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (desc) desc.hidden = !open;
+        if (b.parentNode && b.parentNode.classList) b.parentNode.classList.toggle('open', open);
+      }
+      for (var k = 0; k < svgRows.length; k++) {
+        var on = parseInt(svgRows[k].getAttribute('data-row'), 10) === idx;
+        svgRows[k].classList.toggle('open', on);
+        svgRows[k].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      window.requestAnimationFrame(function () { syncPaneHeight(state.tab); });
+      setTimeout(function () { syncPaneHeight(state.tab); }, 60);
+    }
+    for (var a = 0; a < altarBtns.length; a++) {
+      (function (btn, idx) {
+        btn.addEventListener('click', function () {
+          var wasOpen = btn.getAttribute('aria-expanded') === 'true';
+          setOpenRow(wasOpen ? -1 : idx);
+        });
+      })(altarBtns[a], a);
+    }
+    for (var s = 0; s < svgRows.length; s++) {
+      (function (row, idx) {
+        function activateRow() {
+          var wasOpen = row.classList.contains('open');
+          setOpenRow(wasOpen ? -1 : idx);
+        }
+        row.addEventListener('click', activateRow);
+        row.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+            e.preventDefault();
+            activateRow();
+          }
+        });
+      })(svgRows[s], s);
+    }
+
+    // 지역별 차이 토글
+    var regionBtn = $('#regionToggle');
+    var regionPanel = $('#regionPanel');
+    regionBtn.addEventListener('click', function () {
+      var open = regionBtn.getAttribute('aria-expanded') === 'true';
+      regionBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      regionPanel.hidden = open;
+      var lbl = regionBtn.querySelector('.rt-label');
+      if (lbl) lbl.textContent = open ? '지역별 차이 보기' : '지역별 차이 접기';
+      window.requestAnimationFrame(function () { syncPaneHeight(state.tab); });
+      setTimeout(function () { syncPaneHeight(state.tab); }, 60);
+    });
+
+    // 간소화 체크리스트
+    var chks = $$('#chkList .chk');
+    var countEl = $('#chkCount');
+    function updateChkCount() {
+      var done = 0;
+      for (var i = 0; i < chks.length; i++) {
+        if (chks[i].getAttribute('aria-checked') === 'true') done++;
+      }
+      if (done === chks.length) {
+        countEl.textContent = done + ' / ' + chks.length + ' 준비 완료! 마음이면 충분해요.';
+      } else {
+        countEl.textContent = done + ' / ' + chks.length + ' 준비됨';
+      }
+    }
+    for (var c = 0; c < chks.length; c++) {
+      (function (box) {
+        box.addEventListener('click', function () {
+          var on = box.getAttribute('aria-checked') !== 'true';
+          box.setAttribute('aria-checked', on ? 'true' : 'false');
+          updateChkCount();
+        });
+      })(chks[c]);
+    }
+    updateChkCount();
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initScroller();
+    initMoney();
+    initCondolence();
+    initAncestral();
+    syncPaneHeight(0);
+  });
+})();
+</script>
+</body>
+</html>
